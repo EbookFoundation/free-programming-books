@@ -172,6 +172,7 @@
 * [Aprende JavaScript](https://aprendejavascript.org) - Jonathan MirCha
 * [Aprende javascript](https://www.aprendejavascript.dev) - Miguel Ángel Durán "midudev"
 * [Aprendemos JavaScript](https://www.freecodecamp.org/espanol/news/aprende-javascript-curso-completo-desde-cero/) - Estefania Cassingena Navone
+* [Aprender Go: guía para programadores que ya saben programar](https://oshy.tech/blog/aprender-go/) - OshyTech
 * [Common Lisp](https://andros.dev/cursos/873ef6dd/common-lisp/1/prologo/) - Andros Fenollosa
 * [Curso C#](https://www.pildorasinformaticas.es/course/curso-c) - Juan Díaz (Píldoras Informáticas)
 * [Curso de Javascript](https://edutin.com/curso-de-javascript-4284) - (Edutin Academy)

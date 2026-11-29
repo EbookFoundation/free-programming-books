@@ -202,6 +202,7 @@
 * [Patrones de diseño](https://refactoring.guru/es/design-patterns) - Alexander Shvets (Refactoring.Guru)
 * [Primeros Pasos con Rust](https://learn.microsoft.com/es-es/training/paths/rust-first-steps) - Microsoft Learn
 * [Principios de PHP](https://andros.dev/cursos/daf42619/php/1/base/) - Andros Fenollosa
+* [Programa con Buddy: de cero a tu primer videojuego](https://codebuddies.tech/courses/f910a8ba-4526-47a8-8506-4bc4ffc24175) - CodeBuddies (cuenta requerida para los ejercicios)
 * [Programación de computadoras](https://es.khanacademy.org/computing/computer-programming#programming) - Khan Academy
 * [Programación en entornos interactivos 'Qt - gtk' (2010)](https://ocw.ua.es/es/ingenieria-y-arquitectura/programacion-en-entornos-interactivos-2010.html)
 * [Programación en lenguaje ADA (2010)](https://ocw.unican.es/course/view.php?id=185)
@@ -213,6 +214,7 @@
 * [Programador en C#](https://capacitateparaelempleo.org/pages.php?r=.tema&tagID=12989) - Carlos Slim Foundation (cuenta requerida)
 * [Programador orientado a objetos](https://capacitateparaelempleo.org/pages.php?r=.tema&tagID=4244) - Carlos Slim Foundation (cuenta requerida)
 * [Python](https://andros.dev/cursos/ab396439/python/1/puesta-a-punto-del-entorno/) - Andros Fenollosa
+* [Python con Buddy: de cero a tus propios programas](https://codebuddies.tech/courses/d59ba5a1-468c-46f7-88c4-92378f7cd5fd) - CodeBuddies (cuenta requerida para los ejercicios)
 * [Python Módulo 1](https://www.pildorasinformaticas.es/course/curso-python) - Juan Díaz (Píldoras Informáticas)
 * [Python Módulo 2](https://www.pildorasinformaticas.es/course/curso-python/curso-python-modulo-2) - Juan Díaz (Píldoras Informáticas)
 * [Testing](https://andros.dev/cursos/749264a4/testing/1/introduccion/) - Andros Fenollosa

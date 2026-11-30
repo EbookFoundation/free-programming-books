@@ -145,6 +145,7 @@ Books that cover a specific programming language can be found in the [BY PROGRAM
 
 ### Artificial Intelligence
 
+* [AI – From Token to Insight](https://github.com/ai-and-human/AI-From-Token-to-Insight/blob/main/AI-From-Token-to-Insight-EN.pdf) - Markus Vollmann (PDF) (CC BY-NC-SA)
 * [AI Agent Evaluation](https://hallieren.github.io/ai-agent-evaluation/) - Hallie Ren (HTML, EPUB) (CC BY-NC-SA)
 * [AI: From First Principles](https://www.thequery.in/books/ai-from-first-principles) - Addy (HTML, EPUB)
 * [AI Safety for Fleshy Humans](https://aisafety.dance) - Nicky Case and Hack Club *( :construction: in process)* (CC BY-NC)

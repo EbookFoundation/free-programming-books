@@ -17,6 +17,7 @@
 * [Java](#java)
 * [JavaScript](#javascript)
     * [React](#react)
+* [Künstliche Intelligenz](#künstliche-intelligenz)
 * [LaTeX](#latex)
 * [Linux](#linux)
 * [Meta-Lists](#meta-lists)
@@ -158,6 +159,11 @@
 #### React
 
 * [React lernen und verstehen](https://lernen.react-js.dev) - Manuel Bieh (HTML)
+
+
+### Künstliche Intelligenz
+
+* [KI – vom Token zur Erkenntnis](https://github.com/ai-and-human/AI-From-Token-to-Insight/blob/main/KI-vom-Token-zur-Erkenntnis-DE.pdf) - Markus Vollmann (PDF) (CC BY-NC-SA)
 
 
 ### LaTeX

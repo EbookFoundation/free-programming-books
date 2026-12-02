@@ -197,6 +197,7 @@
 
 ### HTML and CSS
 
+* [Animation Handbook](https://matinmonshizadeh.github.io/animation-handbook/) - Matin Monshizadeh
 * [Bootstrap Builder](https://build.layoutit.com) - Layoutit
 * [CodePen](https://codepen.io)
 * [CSSdeck](https://cssdeck.com)

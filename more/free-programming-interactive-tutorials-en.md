@@ -223,6 +223,7 @@
 
 * [Interactive Vim Tutorial](https://openvim.com) - Henrik Huttunen
 * [nvim-edu](https://s3onghyun.github.io/nvim-edu/) - s3onghyun
+* [Vimtutor online](https://www.vimninja.com/vimtutor) - VimNinja
 
 
 #### Bootstrap

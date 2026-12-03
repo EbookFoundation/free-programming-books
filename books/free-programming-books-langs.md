@@ -1499,6 +1499,7 @@ Books on general-purpose programming that don't focus on a specific language are
 ### Lean
 
 * [Functional Programming in Lean](https://lean-lang.org/functional_programming_in_lean/) - David Thrane Christiansen (HTML) (CC BY)
+* [Mathematics in Lean](https://leanprover-community.github.io/mathematics_in_lean/) - Jeremy Avigad, Patrick Massot (HTML, [PDF](https://leanprover-community.github.io/mathematics_in_lean/mathematics_in_lean.pdf)) (CC BY)
 
 
 ### Limbo

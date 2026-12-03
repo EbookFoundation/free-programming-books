@@ -17,7 +17,6 @@
 * [Java](#java)
 * [JavaScript](#javascript)
     * [React](#react)
-* [Künstliche Intelligenz](#künstliche-intelligenz)
 * [LaTeX](#latex)
 * [Linux](#linux)
 * [Meta-Lists](#meta-lists)
@@ -161,11 +160,6 @@
 * [React lernen und verstehen](https://lernen.react-js.dev) - Manuel Bieh (HTML)
 
 
-### Künstliche Intelligenz
-
-* [KI – vom Token zur Erkenntnis](https://github.com/ai-and-human/AI-From-Token-to-Insight/blob/main/KI-vom-Token-zur-Erkenntnis-DE.pdf) - Markus Vollmann (PDF) (CC BY-NC-SA)
-
-
 ### LaTeX
 
 * [LaTeX - eine Einführung und ein bisschen mehr ...](https://www.fernuni-hagen.de/zdi/docs/a026_latex_einf.pdf) - Manuela Jürgens, Thomas Feuerstack (PDF)
@@ -272,6 +266,7 @@
 
 * [Clean Code Developer: Eine Initiative für mehr Professionalität in der Softwareentwicklung](http://clean-code-developer.de) (Online)
 * [IT-Handbuch für Fachinformatiker](http://openbook.rheinwerk-verlag.de/it_handbuch) - Sascha Kersken (Online)
+* [KI – vom Token zur Erkenntnis](https://github.com/ai-and-human/AI-From-Token-to-Insight/blob/main/KI-vom-Token-zur-Erkenntnis-DE.pdf) - Markus Vollmann (PDF) (CC BY-NC-SA)
 * [Objektorientierte Programmierung](http://openbook.rheinwerk-verlag.de/oop) - Bernhard Lahres, Gregor Rayman (Online)
 * [Scrum und XP im harten Projektalltag](https://res.infoq.com/news/2007/06/scrum-xp-book/en/resources/ScrumAndXpFromTheTrenchesonline_German.pdf) - Henrik Kniberg (PDF)
 

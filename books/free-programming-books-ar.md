@@ -86,6 +86,7 @@
 ### Python
 
 * [البرمجة بلغة بايثون](https://academy.hsoub.com/files/15-البرمجة-بلغة-بايثون/)
+* [مقدمة في برمجة بايثون](https://uotinitiative.org/ar/en-introduction-to-python-programming-2b1fl) - Udayan Das, Aubrey Lawson, Chris Mayfield, Narges Norouzi, `trl.:` Universal Open Textbook Initiative (HTML) (CC BY)
 
 
 ### Raspberry Pi

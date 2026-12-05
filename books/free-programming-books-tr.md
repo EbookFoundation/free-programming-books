@@ -95,7 +95,6 @@
 
 ### HTML and CSS
 
-* [CSS Giriş](http://sercaneraslan.com/css/) - Sercan Eraslan
 * [HTML'e Giriş](http://www.htmldersleri.org)
 * [HTML'e Yolculuk](https://www.github.com/paufsc/journey-to-html)
 

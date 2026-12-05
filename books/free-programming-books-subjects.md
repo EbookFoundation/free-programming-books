@@ -343,6 +343,7 @@ Books that cover a specific programming language can be found in the [BY PROGRAM
 * [Foundations of Databases](http://webdam.inria.fr/Alice/)
 * [PyDB: Build your own SQL database in Python](https://robcox2910.github.io/pydb/) - Rob Cox (HTML)
 * [Readings in Database Systems, 5th Ed.](http://www.redbook.io)
+* [SQL from Zero to Interview-Ready](https://github.com/sqlint/sqlint-free-sql-handbook) - SQLint (PDF, EPUB, Markdown)
 * [Temporal Database Management](https://people.cs.aau.dk/~csj/Thesis/) - Christian S. Jensen
 * [The Theory of Relational Databases](https://web.cecs.pdx.edu/~maier/TheoryBook/TRD.html)
 

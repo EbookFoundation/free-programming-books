@@ -27,7 +27,7 @@
 
 ### Javascript
 
-* [Curs si Tutoriale JavaScript](https://marplo.net/javascript)
+* [Curs si Tutoriale JavaScript](https://web.archive.org/web/20250709224607/https://marplo.net/javascript) *( :card_file_box: archived)*
 
 
 ### LINUX

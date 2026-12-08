@@ -179,4 +179,5 @@
 
 ### <a id="yapay-zeka"></a>Yapay Zeka
 
+* [Claude Code Türkçe Rehber](https://berkantshn.github.io/claude-code-baslangic-rehberi/) - FALCREB (HTML) (CC BY)
 * [Derin Öğrenmeye Dalış](https://tr.d2l.ai/d2l-tr-pytorch.pdf) - Aston Zhang, Zachary C. Lipton, Mu Li, Alexander J. Smola (PDF)

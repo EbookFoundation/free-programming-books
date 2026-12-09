@@ -3,7 +3,6 @@
 * [Android](#android)
 * [HTML and CSS](#html-and-css)
 * [JavaScript](#javascript)
-* [PHP](#php)
 * [Python](#python)
 
 
@@ -27,11 +26,6 @@ ADVANCED - дамытушы. Детальді кодты үйрену.
 ### JavaScript
 
 * [Javascript. Java курсының негізі](https://bilgen.academy/course/view.php?id=506) (BEGINNER)
-
-
-### PHP
-
-* [PHP. Веб-дизайнның динамикалық базасының құрылуы.](https://bilgen.academy/course/view.php?id=508) (BEGINNER)
 
 
 ### Python

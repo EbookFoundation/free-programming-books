@@ -668,6 +668,7 @@
 
 ### Python
 
+* [代码岛：小学生零基础编程](https://github.com/pollybird/coding_island_children_book) - 凤城老人 (PDF, EPUB)
 * [简明 Python 教程](https://web.archive.org/web/20200822010330/https://bop.mol.uno/) - Swaroop C H、沈洁元(翻译)、漠伦(翻译) *( :card_file_box: archived)*
 * [人生苦短，我用python](https://www.cnblogs.com/derek1184405959/p/8579428.html) - zhang_derek *(内含丰富的笔记以及各类教程)*
 * [深入 Python 3](https://github.com/jiechic/diveintopython3)

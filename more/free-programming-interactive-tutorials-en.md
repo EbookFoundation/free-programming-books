@@ -422,6 +422,7 @@
 * [Python Tutorial](https://www.w3schools.com/python) - W3Schools
 * [Python Tutorial](https://www.scaler.com/topics/python/) - Scaler Topics
 * [Python Tutorial](https://www.pythontutorial.net) - Anthony Pham (pythontutorial.net)
+* [Python Tutorial for Data Analytics](https://skillancy.in/learn/python) - Skillancy
 * [Pythonlings](https://pythonlings.abhik.ai) - Abhik Sarkar
 * [Scientific Computing with Python Certification](https://www.freecodecamp.org/learn/scientific-computing-with-python/) - freeCodeCamp
 

@@ -52,6 +52,7 @@
 * [Selenium](#selenium)
 * [Solidity](#solidity)
 * [SQL](#sql)
+* [Vi](#vi)
 * [XML](#xml)
 
 
@@ -498,6 +499,11 @@
 * [SQLBolt](http://sqlbolt.com)
 * [SQLMaxx Learn](https://sqlmaxx.com/learn-sql/)
 * [SQLZoo](https://sqlzoo.net/wiki/SQL_Tutorial)
+
+
+### Vi
+
+* [Learn Vi: build mobile apps](https://victor-folorunso.github.io/vi-studio/learn/) - Victor Folorunso
 
 
 ### XML

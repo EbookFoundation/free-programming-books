@@ -189,6 +189,8 @@
 
 * [Cấu trúc dữ liệu và Giải thuật](https://www.youtube.com/playlist?list=PLoaAbmGPgTSNMAzkKBHkh2mLuBk54II5L) - Ông Dev
 * [Danh sách những tài liệu hay về Thuật toán và Lập trình thi đấu](https://github.com/tmsanghoclaptrinh/tmsang-hoc-thuat-toan) - Tờ Mờ Sáng học Lập trình
+* [Thuật toán 1 (Stanford Algorithms 1, phụ đề tiếng Việt)](https://opener.com.vn/courses/algorithms-1) - Tim Roughgarden, `trl.:` OpenER
+* [Thuật toán 2 (Stanford Algorithms 2, phụ đề tiếng Việt)](https://opener.com.vn/courses/algorithms-2) - Tim Roughgarden, `trl.:` OpenER
 
 
 ### Dart
@@ -346,6 +348,8 @@
 
 ### Machine-Learning
 
+* [Học máy (Harvard CS 181, phụ đề tiếng Việt)](https://opener.com.vn/courses/machine-learning) - Finale Doshi-Velez, David C. Parkes, `trl.:` OpenER
+* [Học từ dữ liệu (Caltech CS 156, phụ đề tiếng Việt)](https://opener.com.vn/courses/learning-from-data) - Yaser Abu-Mostafa, `trl.:` OpenER
 * [Khóa tự học machine learning cơ bản](https://www.youtube.com/playlist?list=PLZEIt444jqpBPoqtW2ARJp9ICnF3c7vJC) - Son Nguyen
 * [Lập trình Machine learning cơ bản với Python](https://www.youtube.com/playlist?list=PL33lvabfss1zLDVHXW_YUJxhxBFap-vm_) - K team
 * [Machine learing cơ bản](https://machinelearningcoban.com) - Vũ Hữu Tiệp *( :construction: in process)*

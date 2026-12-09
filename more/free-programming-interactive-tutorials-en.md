@@ -496,6 +496,7 @@
 * [SQL Terminal Simulator](https://devops-daily.com/games/sql-terminal-simulator) - DevOps Daily
 * [SQL Tutorial](https://www.w3schools.com/sql) - W3Schools
 * [SQL Tutorial](https://www.scaler.com/topics/sql/) - Scaler Topics
+* [SQL Tutorial: Learn SQL Basics to Advanced](https://skillancy.in/learn/sql) - Skillancy
 * [SQLBolt](http://sqlbolt.com)
 * [SQLMaxx Learn](https://sqlmaxx.com/learn-sql/)
 * [SQLZoo](https://sqlzoo.net/wiki/SQL_Tutorial)

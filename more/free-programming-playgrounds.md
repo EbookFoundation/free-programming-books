@@ -283,6 +283,7 @@
 * [CodeChef](https://www.codechef.com/ide)
 * [GeeksforGeeks](https://ide.geeksforgeeks.org)
 * [Ideone](https://ideone.com)
+* [OctuCode Simulator](https://octucode.com/simulator.html)
 * [OnlineGDB](https://www.onlinegdb.com)
 
 

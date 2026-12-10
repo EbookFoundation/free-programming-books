@@ -321,6 +321,7 @@
 * [Libre Academy](https://libre.academy) - Rust, Python, JavaScript, TypeScript, Go, Zig, and 20+ more
 * [Python Tutor](https://pythontutor.com) - Python, Java, JavaScript, TypeScript, Ruby, C, C++
 * [The Fullstack Tutorial for GraphQL](https://www.howtographql.com)
+* [Tutorials Center](https://tutorialscenter.com) - HTML, CSS, JavaScript, Python, SQL, Java, C++, Go, Rust, React, and 100+ more
 
 
 #### Operating systems

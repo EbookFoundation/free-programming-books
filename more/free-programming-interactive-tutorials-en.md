@@ -423,6 +423,7 @@
 * [Python Tutorial](https://www.w3schools.com/python) - W3Schools
 * [Python Tutorial](https://www.scaler.com/topics/python/) - Scaler Topics
 * [Python Tutorial](https://www.pythontutorial.net) - Anthony Pham (pythontutorial.net)
+* [Python Tutorial for Data Analytics](https://skillancy.in/learn/python) - Skillancy
 * [Pythonlings](https://pythonlings.abhik.ai) - Abhik Sarkar
 * [Scientific Computing with Python Certification](https://www.freecodecamp.org/learn/scientific-computing-with-python/) - freeCodeCamp
 
@@ -496,6 +497,7 @@
 * [SQL Terminal Simulator](https://devops-daily.com/games/sql-terminal-simulator) - DevOps Daily
 * [SQL Tutorial](https://www.w3schools.com/sql) - W3Schools
 * [SQL Tutorial](https://www.scaler.com/topics/sql/) - Scaler Topics
+* [SQL Tutorial: Learn SQL Basics to Advanced](https://skillancy.in/learn/sql) - Skillancy
 * [SQLBolt](http://sqlbolt.com)
 * [SQLMaxx Learn](https://sqlmaxx.com/learn-sql/)
 * [SQLZoo](https://sqlzoo.net/wiki/SQL_Tutorial)

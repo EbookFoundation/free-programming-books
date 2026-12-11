@@ -49,8 +49,7 @@ Books that cover a specific programming language can be found in the [BY PROGRAM
 * [Search Engines](#search-engines)
 * [Security & Privacy](#security--privacy)
 * [Software Architecture](#software-architecture)
-* [Standards](#standards)<img width="603" height="452" alt="image" src="https://github.com/user-attachments/assets/569f60d1-29eb-4bc3-8640-6acc6f3c6b7a" />
-
+* [Standards](#standards)
 * [Theoretical Computer Science](#theoretical-computer-science)
 * [Version Control Systems](#version-control-systems)
 * [Web Performance](#web-performance)

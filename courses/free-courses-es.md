@@ -66,7 +66,7 @@
 
 * [Arquitéctura e ingeniería de computadores](https://ocw.unican.es/course/view.php?id=162)
 * [Arquitecturas Distribuidas (2012)](http://ocw.bib.upct.es/course/view.php?id=137)
-* [Bases Matemáticas: Álgebra](https://www.edx.org/course/bases-matematicas-algebra-upvalenciax-bma101x-2)
+* [Bases Matemáticas: Álgebra](https://www.edx.org/learn/algebra/universitat-politecnica-de-valencia-bases-matematicas-algebra)
 * [Curso de R básico](https://ocw.uca.es/course/view.php?id=62)
 * [Dispositivos móviles para la Gestión del Territorio](https://www.edx.org/course/dispositivos-moviles-para-la-gestion-del-upvalenciax-dmt201x-1)
 * [Estadística básica con R y R-Commander](https://ocw.uca.es/course/view.php?id=11)
@@ -145,8 +145,8 @@
 
 * [Access Avanzado (2010)](https://www.pildorasinformaticas.es/course/access-2010-avanzado) - Juan Díaz (Píldoras Informáticas)
 * [Access Básico (2010)](https://www.pildorasinformaticas.es/course/curso-access-2010-basico) - Juan Díaz (Píldoras Informáticas)
-* [Excel 1 - Básico](https://www.edx.org/course/excel-upvalenciax-xls101x-1)
-* [Excel 2 - Gestión de Datos](https://www.edx.org/course/excel-2-gestion-de-datos-upvalenciax-xls201x)
+* [Excel 1 - Básico](https://www.edx.org/learn/computer-science/universitat-politecnica-de-valencia-excel-fundamentals)
+* [Excel 2 - Gestión de Datos](https://www.edx.org/learn/computer-science/universitat-politecnica-de-valencia-excel-data-management)
 * [Excel Avanzado (2010)](https://www.pildorasinformaticas.es/course/excel-avanzado-2010) - Juan Díaz (Píldoras Informáticas)
 * [Excel Básico (2010)](https://www.pildorasinformaticas.es/course/excel-basico) - Juan Díaz (Píldoras Informáticas)
 * [Excel Básico a Avanzado (2019)](https://www.pildorasinformaticas.es/course/excel-2019-basico-medio-avanzado) - Juan Díaz (Píldoras Informáticas)

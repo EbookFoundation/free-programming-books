@@ -179,4 +179,4 @@
 
 ### <a id="yapay-zeka"></a>Yapay Zeka
 
-* [Derin Öğrenmeye Dalış](https://tr.d2l.ai/d2l-tr-pytorch.pdf) - Aston Zhang, Zachary C. Lipton, Mu Li, Alexander J. Smola (PDF)
+* [Derin Öğrenmeye Dalış](https://tr.d2l.ai/pdf/Dive-into-Deep-Learning-pytorch.pdf) - Aston Zhang, Zachary C. Lipton, Mu Li, Alexander J. Smola (PDF)

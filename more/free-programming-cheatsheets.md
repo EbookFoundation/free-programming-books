@@ -327,6 +327,7 @@
 * [Vim Cheat Sheet](https://vim.rtorr.com) - Richard Torruellas (HTML)
 * [Vim Cheat Sheet](https://learn.webterm.app/en/cheatsheet/vim) - WebTerm Learn (HTML, PDF) (CC BY)
 * [Vim Cheatsheet](https://devhints.io/vim) - Devhints, Rico Santa Cruz (HTML)
+* [Vim Keyboard Cheat Sheet](https://www.vimninja.com/keyboard) - VimNinja (HTML, PDF) (CC BY)
 * [Vim Médio (pt)](https://aurelio.net/vim/vim-medio.txt) - Aurelio Marinho Jargas (HTML)
 * [Visual Studio Code: Keyboard shortcuts for Linux](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-linux.pdf) - Visual Studio Code (PDF)
 * [Visual Studio Code: Keyboard shortcuts for macOS](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-macos.pdf) - Visual Studio Code (PDF)

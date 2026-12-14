@@ -24,12 +24,12 @@
 
 ### Haskell
 
-* [Вивчить собі Хаскела на велике щастя!](http://haskell.trygub.com) - Міран Ліповача
+* [Вивчить собі Хаскела на велике щастя!](https://haskell.trygub.com) - Міран Ліповача
 
 
 ### JavaScript
 
-* [Розуміння ECMAScript 6](http://understandinges6.denysdovhan.com) - Денис Довгань (LambdaBooks)
+* [Розуміння ECMAScript 6](https://understandinges6.denysdovhan.com) - Денис Довгань (LambdaBooks)
 
 
 #### React
@@ -39,7 +39,7 @@
 
 ### Language Agnostic
 
-* [Дизайн-патерни - просто, як двері](http://designpatterns.andriybuday.com) - Андрій Будай
+* [Дизайн-патерни - просто, як двері](https://designpatterns.andriybuday.com) - Андрій Будай
 
 
 ### PHP

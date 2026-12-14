@@ -24,7 +24,7 @@
 ### C
 
 * [C](https://fi.wikibooks.org/wiki/C) - Wikikirjasto
-* [C-ohjelmointi](http://www.ohjelmointiputka.net/oppaat/opas.php?tunnus=c_esittaja)
+* [C-ohjelmointi](https://www.ohjelmointiputka.net/oppaat/opas.php?tunnus=c_esittaja)
 * [Ohjelmoinnin perusteet ja C-kieli](http://cs.stadia.fi/~silas/ohjelmointi/c_opas) - Simo Silander
 
 
@@ -37,7 +37,7 @@
 
 * [C++](https://fi.wikibooks.org/wiki/C%2B%2B) - Wikikirjasto
 * [C++-ohjelmointi](https://www.ohjelmointiputka.net/oppaat/opas.php?tunnus=cpp_ohj_01)
-* [C++-opas](http://www.nic.funet.fi/c++opas/) - Aleksi Kallio
+* [C++-opas](https://www.nic.funet.fi/c++opas/) - Aleksi Kallio
 * [Olioiden ohjelmointi C++:lla](https://web.archive.org/web/20170918213135/http://www.cs.tut.fi/~oliot/kirja/olioiden-ohjelmointi-uusin.pdf) - Matti Rintala, Jyke Jokinen (PDF) *( :card_file_box: archived)*
 
 
@@ -65,7 +65,7 @@
 ### PHP
 
 * [PHP](https://fi.wikibooks.org/wiki/PHP) - Wikikirjasto
-* [PHP-ohjelmointi](http://www.ohjelmointiputka.net/oppaat/opas.php?tunnus=php_01)
+* [PHP-ohjelmointi](https://www.ohjelmointiputka.net/oppaat/opas.php?tunnus=php_01)
 
 
 ### Python

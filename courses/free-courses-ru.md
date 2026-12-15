@@ -178,6 +178,7 @@ ADV - Продвинутый. Тонкости.
 * [Python для начинающих](https://ru.code-basics.com/languages/python) - Code-basics (BEG)
 * [Python на практике: Каникулы Багги. Пайтландия](https://stepik.org/course/294049) - PROкод (Stepik) (BEG)
 * [Python: основы и применение](https://stepik.org/course/512) - Константин Зайцев, Антон Гардер (Stepik) (INT)
+* [Python с нуля для ЕГЭ по информатике](https://kodumka.ru/courses/python) - Кодумка (BEG)
 * [Python с нуля: Пайтландия. Книга 1](https://stepik.org/course/279318) - PROкод (Stepik) (BEG)
 
 

@@ -239,7 +239,7 @@
 
 ### Robotics
 
-* [Robotics Engineering from Scratch](https://robotics-from-scratch.robotics-site.workers.dev) - joey114132
+* [처음부터 배우는 로봇공학 (Robotics Engineering from Scratch)](https://robotics-from-scratch.robotics-site.workers.dev/?lang=ko) - joey114132
 
 
 ### Ruby

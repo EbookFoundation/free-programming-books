@@ -311,6 +311,7 @@
 * [Training & Fine-Tuning LLMs for Production](https://learn.activeloop.ai/courses/llms) - Activeloop *(account required)*
 * [Understanding Large Language Models — Foundations and Safety (CS 194/294-267)](https://www.youtube.com/playlist?list=PLJ66BAXN6D8H_gRQJGjmbnS5qCWoxJNfe) - Responsible Decentralized Intelligence (UC Berkeley EECS)
 * [Vibe Coding for Beginners](https://www.youtube.com/playlist?list=PLLRVNOCjAuec) - Amplified Architect
+* [What Is Vibe Coding? The Beginner's Guide for Aspiring AI Coding Architects](https://ddsboston.com/pages/dva-what-is-vibe-coding-masterclass) - Robert McCullock (HTML)
 
 
 ### Assembly

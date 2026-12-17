@@ -493,6 +493,7 @@
 * [MySQL Tutorial](https://www.mysqltutorial.org) - Anthony Pham (mysqltutorial.org)
 * [Select Star SQL](https://selectstarsql.com) - Zi Chong Kao (CC BY-SA)
 * [SQL at Codecademy](https://www.codecademy.com/courses/learn-sql)
+* [SQL Bun](https://sqlbun.fyi)
 * [SQL Introduction](https://a1lab.tech/sql/introduction) - A1Lab
 * [SQL Murder Mystery](https://mystery.knightlab.com) - Joon Park, Cathy He
 * [SQL Server Tutorial](https://www.tutlane.com/tutorial/sql-server) - tutlane

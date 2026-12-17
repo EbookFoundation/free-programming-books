@@ -5,6 +5,8 @@
 Volunteers have translated many of our Contributing, How-to, and Code of Conduct documents into languages covered by our lists:
 
 - Arabic / al arabiya / العربية
+  - [مدونة قواعد السلوك](CODE_OF_CONDUCT-ar.md)
+  - [المساهمة](CONTRIBUTING-ar.md)
   - [How-to](HOWTO-ar.md)
 - Azerbaijani / Азәрбајҹан дили / آذربايجانجا ديلي
 - Bengali / বাংলা

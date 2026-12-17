@@ -143,7 +143,7 @@
 ### Perl
 
 * [Perl](https://pl.wikibooks.org/wiki/Perl) - Wikibooks
-* [Samouczek Perl](https://www.w3big.com/pl/perl/default.html) - w3big.com
+* [Samouczek Perl](https://web.archive.org/web/20251012023950/https://www.w3big.com/pl/perl/default.html) - w3big.com
 
 
 ### PHP

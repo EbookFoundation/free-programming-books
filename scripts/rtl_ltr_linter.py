@@ -109,7 +109,7 @@ INLINE_CODE_RE = re.compile(r'^`.*`$')
 
 # Regex to identify the start of a code block (```)
 # Can be preceded by spaces or a '>' character (for blockquotes)
-CODE_FENCE_START = re.compile(r'^\s*>?\s*```')
+CODE_FENCE_START = re.compile(r'^\s*>?\s*(`{3,})')
 
 # Regex to identify text entirely enclosed in parentheses or square brackets.
 # Useful for skipping segments like "(PDF)" or "[Free]" during analysis.
@@ -238,14 +238,28 @@ def lint_file(path, cfg):
     # Initialized with the file's base direction context.
     block_context_stack = [file_direction_ctx]
 
+    # Fenced code block state: every line between an opening and its closing
+    # fence is code, not Markdown, so it must not be linted. A closing fence
+    # must be at least as long as the opening one (CommonMark).
+    fence_len = 0
+
     # Iterate over each line of the file with its line number
     for idx, line in enumerate(lines, 1):
 
         # The active block direction context for the current line is the top of the stack.
         active_block_direction_ctx = block_context_stack[-1]
 
-        # Skip lines that start a code block (```)
-        if CODE_FENCE_START.match(line): continue
+        # Track fenced code blocks (``` ... ```) and skip their content
+        fence_match = CODE_FENCE_START.match(line)
+        if fence_match:
+            ticks = len(fence_match.group(1))
+            if fence_len == 0:
+                fence_len = ticks
+            elif ticks >= fence_len:
+                fence_len = 0
+            continue
+        if fence_len:
+            continue
 
         # Find all opening and closing <div> tags on the line to handle cases
         # where there can be multiple <div> opening and closing on the same line

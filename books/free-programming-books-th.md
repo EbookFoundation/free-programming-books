@@ -17,7 +17,7 @@
 
 ### <a id="csharp"></a>C\#
 
-* [บทเรียนภาษา C#](http://marcuscode.com/lang/csharp) - MarcusCode
+* [บทเรียนภาษา C#](https://marcuscode.com/lang/csharp) - MarcusCode
 
 
 ### Game Development
@@ -42,12 +42,12 @@
 * [แบบฝึกปฏิบัติฉบับวาจาจาวา](https://www-old.cp.eng.chula.ac.th/books/java101-lb/) - สมชาย ประสิทธิ์จูตระกูล
 * [เริ่มเรียนเขียนโปรแกรมฉบับวาจาจาวา](https://www-old.cp.eng.chula.ac.th/wp-content/uploads/2022/01/JavaProg_vjjv_3.0.1.pdf) - สมชาย ประสิทธิ์จูตระกูล (PDF)
 * [เริ่มเรียนเขียนโปรแกรม: ฉบับวาจาจาวา](https://www-old.cp.eng.chula.ac.th/books/bp-vjjv/) - สมชาย ประสิทธิ์จูตระกูล
-* [Java Programming Concept](http://it.e-tech.ac.th/poohdevil/JavaConcepts/) - Rungrote Phonkam
+* [Java Programming Concept](https://it.e-tech.ac.th/poohdevil/JavaConcepts/) - Rungrote Phonkam
 
 
 ### PHP
 
-* [พื้นฐานภาษา PHP](http://marcuscode.com/lang/php) - MarcusCode
+* [พื้นฐานภาษา PHP](https://marcuscode.com/lang/php) - MarcusCode
 
 
 ### Python

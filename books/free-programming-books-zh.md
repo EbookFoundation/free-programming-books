@@ -125,7 +125,7 @@
 * [命令行的艺术](https://github.com/jlevy/the-art-of-command-line/blob/master/README-zh.md)
 * [鸟哥的 Linux 私房菜 服务器架设篇](http://cn.linux.vbird.org/linux_server/)
 * [鸟哥的 Linux 私房菜 基础学习篇](http://cn.linux.vbird.org/linux_basic/linux_basic.php)
-* [嵌入式 Linux 知识库 (eLinux.org 中文版)](https://tinylab.gitbooks.io/elinux/content/zh/)
+* [嵌入式 Linux 知识库 (eLinux.org 中文版)](https://github.com/tinyclub/elinux/blob/master/zh/README.md)
 * [Docker — 从入门到实践](https://github.com/yeasy/docker_practice)
 * [Docker 入门实战](http://yuedu.baidu.com/ebook/d817967416fc700abb68fca1)
 * [Docker 中文指南](https://github.com/widuu/chinese_docker)
@@ -776,7 +776,7 @@
 #### Deno
 
 * [Deno 钻研之术](https://deno-tutorial.js.org)
-* [Deno进阶开发笔记](https://chenshenhai.com/deno_note) - 大深海
+* [Deno进阶开发笔记](https://github.com/chenshenhai/deno_note) - 大深海
 
 
 ### VBA (Microsoft Visual Basic Applications)

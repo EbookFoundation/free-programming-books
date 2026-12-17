@@ -26,7 +26,7 @@
 
 * [Bóson Treinamentos - Curso de Modelagem de Dados](https://www.youtube.com/playlist?list=PLucm8g_ezqNoNHU8tjVeHmRGBFnjDIlxD) (screencast)
 * [Curso em Vídeo - Banco de Dados MySQL](https://www.youtube.com/playlist?list=PLHz_AreHm4dkBs-795Dsgvau_ekxg8g1r) - Gustavo Guanabara (screencast)
-* [DatabaseCast](http://databasecast.com.br) (podcast)
+* [DatabaseCast](https://databasecast.com.br) (podcast)
 
 
 ### DataScience
@@ -42,7 +42,7 @@
 
 ### Game development
 
-* [Podquest](http://www.podquest.com.br) (podcast)
+* [Podquest](https://www.podquest.com.br) (podcast)
 
 
 ### Go
@@ -86,7 +86,7 @@
 * [Engineering Sessions S02](https://www.youtube.com/playlist?list=PLJ_lIzJ_Nd1RWTc9uSrl-5rprIQp6GIOZ) - Carlos Nogueira (DevOps) (podcast)
 * [Experience Podcast - Curso em Vídeo](https://www.youtube.com/playlist?list=PLHz_AreHm4dlAL49NfFvf7lUP2jrcMlYQ) (podcast)
 * [Grok Podcast](http://www.grokpodcast.com) (podcast)
-* [Hipsters Ponto Tech](http://hipsters.tech) (podcast)
+* [Hipsters Ponto Tech](https://hipsters.tech) (podcast)
 * [M1 Podcast](https://www.youtube.com/playlist?list=PLHA9dlpmDGwJJO2Q6eR60R7tjMidaEFY5) - Startup Life (podcast)
 * [NerdTech (Jovem Nerd)](https://jovemnerd.com.br/podcasts/nerdtech) (podcast)
 * [OsProgramadores](https://anchor.fm/osprogramadores) (podcast)

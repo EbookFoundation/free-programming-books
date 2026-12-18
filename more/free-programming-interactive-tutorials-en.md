@@ -86,6 +86,7 @@
 
 * [AI Agents Foundations](https://beginnercoder.net/learn/ai-agents) - BeginnerCoder
 * [Generative AI tutorial](https://www.geeksforgeeks.org/artificial-intelligence/generative-ai-tutorial/) - GeeksforGeeks
+* [The AI Engineer's Field Guide: From LLM Internals, Production RAG & MCP Agents to Local Deployment & Spec-Driven Development](https://ai-purplemaple.com/learn/en/books/ai-engineering/) - Purple Maple
 
 
 ### <a id="csharp"></a>C#

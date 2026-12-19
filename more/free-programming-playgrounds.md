@@ -28,6 +28,7 @@
 * [Kotlin](#kotlin)
 * [Kubernetes](#kubernetes)
 * [Linux](#linux)
+* [Lua](#lua)
 * [Multiple Languages](#multiple-languages)
 * [.Net](#dotnet)
 * [Nim](#nim)
@@ -279,6 +280,11 @@
 * [Online Linux Terminal and Playground](https://labex.io/tutorials/linux-online-linux-playground-372915)
 
 
+### Lua
+
+* [Online Lua Compiler](https://devpocketknife.com/lua-compiler/) - DevPocketKnife
+
+
 ### Multiple Languages
 
 * [CodeChef](https://www.codechef.com/ide)
@@ -332,6 +338,7 @@
 * [InterviewBit - Online Python Compiler IDE](https://www.interviewbit.com/online-python-compiler/)
 * [Online Python](https://www.online-python.com)
 * [Online Python Compiler](https://coddy.tech/playground/python) - Coddy
+* [Online Python Compiler](https://devpocketknife.com/python-compiler/) - DevPocketKnife
 * [Online Python Compiler](https://www.programiz.com/python-programming/online-compiler/) - Programiz
 * [Online Python Compiler](https://www.tutorialspoint.com/online_python_compiler.php) - Tutorialspoint
 * [OnlineGDB](https://www.onlinegdb.com/online_python_compiler)
@@ -383,6 +390,7 @@
 ### Ruby
 
 * [Codepad](http://codepad.org/?lang=Ruby)
+* [Online Ruby Compiler](https://devpocketknife.com/ruby-compiler/) - DevPocketKnife
 * [SoloLearn](https://code.sololearn.com/ruby)
 * [TryRuby](https://try.ruby-lang.org)
 

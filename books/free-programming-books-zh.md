@@ -193,6 +193,7 @@
 
 ### 人工智能
 
+* [Agent Harness 2027: 编排高级人工智能系统](https://busson.github.io/agent_harness_2027/zh/) - Antonio Busson
 * [大规模语言模型：从理论到实践](https://llmbook-zh.github.io) - 张奇、桂韬、郑锐、黄沛 等
 * [动手实战人工智能](https://aibydoing.com) - huhuhang
 * [动手学强化学习](https://hrl.boyuai.com) - 张伟楠、沈键、俞勇

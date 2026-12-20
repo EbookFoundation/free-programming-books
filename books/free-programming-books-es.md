@@ -100,6 +100,7 @@
 
 #### Inteligencia Artificial
 
+* [Agent Harness 2027: Orquestando Sistemas Avanzados de Inteligencia Artificial](https://busson.github.io/agent_harness_2027/es/) - Antonio Busson (HTML) (CC BY)
 * [Deep Learning](http://www.uhu.es/publicaciones/?q=libros&code=1252) - Isaac Pérez Borrero, Manuel E. Gegúndez Arias (PDF)
 * [Libro online de IAAR](https://iaarbook.github.io) - Raúl E. López Briega, IAAR (HTML)
 

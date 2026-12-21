@@ -1253,6 +1253,7 @@
 * [ReactJS Tutorials](https://www.geeksforgeeks.org/reactjs-tutorials) - GeeksforGeeks
 * [Start Using React to Build Web Applications](https://egghead.io/courses/react-fundamentals) - Joe Maddalone
 * [The Beginner's Guide to React](https://egghead.io/courses/the-beginner-s-guide-to-react) - Kent C. Dodds
+* [Understand React, not just its syntax](https://learn-react-course.pages.dev/en/) - Zdeněk Grežďo
 
 
 #### React Native

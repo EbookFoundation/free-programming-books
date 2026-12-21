@@ -32,12 +32,12 @@
 
 ### C
 
-* [ภาษา C](http://marcuscode.com/lang/c) - MarcusCode
+* [ภาษา C](https://marcuscode.com/lang/c) - MarcusCode
 
 
 ### <a id="csharp"></a>C\#
 
-* [ภาษา C#](http://marcuscode.com/lang/csharp) - MarcusCode
+* [ภาษา C#](https://marcuscode.com/lang/csharp) - MarcusCode
 
 
 ### <a id="cpp"></a>C++

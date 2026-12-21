@@ -321,7 +321,7 @@
 * [ExtendsClass](https://extendsclass.com/php.html)
 * [Online PHP editor](https://3v4l.org) - 3v4l
 * [PHPHub](https://phphub.net/sandbox/)
-* [PHPTester](http://phptester.net)
+* [PHPTester](https://phptester.net)
 * [SoloLearn](https://code.sololearn.com/php)
 
 

@@ -117,7 +117,7 @@
 * [APL Practice Problems](https://problems.tryapl.org)
 * [BaekJoon Online Judge](http://www.acmicpc.net)
 * [beecrowd](https://www.beecrowd.com.br)
-* [Bugger](https://bugger.in/practice) (account *required* to run code)
+* [Bugger.in](https://bugger.in/practice) (some exercises can be run without an account)
 * [CareerCup](http://www.careercup.com)
 * [CheckIO](http://www.checkio.org)
 * [Codechef](https://www.codechef.com/problems/school)

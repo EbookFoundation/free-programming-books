@@ -144,6 +144,7 @@ Books that cover a specific programming language can be found in the [BY PROGRAM
 
 ### Artificial Intelligence
 
+* [Agent Harness 2027: Orchestrating Advanced Artificial Intelligence Systems](https://busson.github.io/agent_harness_2027/en/) - Antonio Busson (HTML) (CC BY)
 * [AI – From Token to Insight](https://github.com/ai-and-human/AI-From-Token-to-Insight/blob/main/AI-From-Token-to-Insight-EN.pdf) - Markus Vollmann (PDF) (CC BY-NC-SA)
 * [AI Agent Evaluation](https://hallieren.github.io/ai-agent-evaluation/) - Hallie Ren (HTML, EPUB) (CC BY-NC-SA)
 * [AI: From First Principles](https://www.thequery.in/books/ai-from-first-principles) - Addy (HTML, EPUB)

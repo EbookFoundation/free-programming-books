@@ -44,7 +44,7 @@
 
 ### Linux
 
-* [Ubuntu Linux for You](http://eimaung.com/ubuntu-for-you) - Ei Maung (PDF)
+* [Ubuntu Linux for You](https://eimaung.com/ubuntu-for-you) - Ei Maung (PDF)
 
 
 ### PHP
@@ -60,7 +60,7 @@
 
 ### Python
 
-* [Programming Basic For Beginner](http://books.saturngod.net/programming_basic/) - Saturngod
+* [Programming Basic For Beginner](https://books.saturngod.net/programming_basic/) - Saturngod
 
 
 ### TypeScript
@@ -70,7 +70,7 @@
 
 ### Web Development
 
-* [Professional Web Developer](http://eimaung.com/professional-web-developer) - Ei Maung (PDF)
+* [Professional Web Developer](https://eimaung.com/professional-web-developer) - Ei Maung (PDF)
 * [Professional Web Developer 2023](https://eimaung.com/pwd2023/) - Ei Maung (PDF)
 * [Rockstar Developer](http://eimaung.com/rockstar-developer) - Ei Maung (PDF)
 * [Rockstar Developer 2025](https://github.com/eimg/rsd25) - Ei Maung (PDF, EPUB)

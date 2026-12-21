@@ -81,6 +81,7 @@ This project lists books and other resources grouped by genres:
 
 + [Arabic / al arabiya / العربية](books/free-programming-books-ar.md)
 + [Azerbaijani / Азәрбајҹан дили / آذربايجانجا ديلي](books/free-programming-books-az.md)
++ [Belarusian / беларуская мова](books/free-programming-books-be.md)
 + [Bengali / বাংলা](books/free-programming-books-bn.md)
 + [Bulgarian / български](books/free-programming-books-bg.md)
 + [Burmese / မြန်မာဘာသာ](books/free-programming-books-my.md)

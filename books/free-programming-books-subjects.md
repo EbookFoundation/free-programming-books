@@ -467,6 +467,7 @@ Books that cover a specific programming language can be found in the [BY PROGRAM
 * [Dive into Deep Learning](https://d2l.ai)
 * [Elements of AI](https://www.elementsofai.com) - MinnaLearn, University of Helsinki
 * [Explorations in Parallel Distributed Processing: A Handbook of Models, Programs, and Exercises](https://web.stanford.edu/group/pdplab/pdphandbook) - James L. McClelland
+* [Fairness and Machine Learning: Limitations and Opportunities](https://fairmlbook.org) - Solon Barocas, Moritz Hardt, Arvind Narayanan (HTML, PDF) (CC BY-NC-ND)
 * [Foundations of Machine Learning, Second Edition](https://mitpress.ublish.com/ebook/foundations-of-machine-learning--2-preview/7093/Cover) - Mehryar Mohri, Afshin Rostamizadeh, Ameet Talwalkar
 * [Free and Open Machine Learning](https://nocomplexity.com/documents/fossml/) - Maikel Mardjan (HTML)
 * [Gaussian Processes for Machine Learning](https://www.gaussianprocess.org/gpml/) - Carl Edward Rasmussen, Christopher K.I. Williams

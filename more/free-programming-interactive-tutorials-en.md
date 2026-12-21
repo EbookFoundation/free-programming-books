@@ -248,7 +248,7 @@
 
 ### JavaScript
 
-* [ABC of JavaScript : An Interactive JavaScript Tutorial](http://www.openjs.com/tutorials/basic_tutorial/)
+* [ABC of JavaScript : An Interactive JavaScript Tutorial](https://www.openjs.com/tutorials/basic_tutorial/)
 * [Codecademy jquery track](https://www.codecademy.com/learn/jquery)
 * [Functional Programming in Javascript](https://github.com/ReactiveX/learnrx)
 * [JavaScript Algorithms and Data Structures Certification](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/) - freeCodeCamp
@@ -261,12 +261,12 @@
 * [JavaScript Tutorial and Overview](https://www.afterhoursprogramming.com/tutorial/javascript/) - After Hours Programming
 * [Javascripting](https://github.com/workshopper/javascripting)
 * [JSchallenger](https://www.jschallenger.com)
-* [Learn JavaScript](http://www.learn-js.org)
+* [Learn JavaScript](https://www.learn-js.org)
 * [Learn JavaScript](https://learnjavascript.online)
 * [Learn JavaScript: Online Course for Free](https://code-basics.com/languages/javascript) - Code Basics
-* [Learn knockout.js](http://learn.knockoutjs.com)
+* [Learn knockout.js](https://learn.knockoutjs.com)
 * [Learning Advanced JavaScript](http://ejohn.org/apps/learn/)
-* [Try jQuery](http://try.jquery.com)
+* [Try jQuery](https://try.jquery.com)
 
 
 #### AngularJS
@@ -276,7 +276,7 @@
 * [AngularJS Tutorial](https://www.w3schools.com/angular/) - W3Schools
 * [AngularJS Tutorial](https://www.scaler.com/topics/angular/) - Scaler Topics
 * [egghead.io: Learn AngularJS with Tutorial Videos & Training](https://egghead.io)
-* [Learn AngularJS with free interactive lessons](http://www.learn-angular.org)
+* [Learn AngularJS with free interactive lessons](https://www.learn-angular.org)
 
 
 #### jQuery
@@ -316,7 +316,7 @@
 
 ### Language Agnostic
 
-* [CodeCombat](http://codecombat.com) - Python, JavaScript, CoffeeScript, Clojure, Lua, Io
+* [CodeCombat](https://codecombat.com) - Python, JavaScript, CoffeeScript, Clojure, Lua, Io
 * [Codility](https://codility.com/programmers/)
 * [Introduction to the Coding Interview Prep Algorithms](https://www.freecodecamp.org/learn/coding-interview-prep/#algorithms) - freeCodeCamp
 * [Learn Blazingly Fast](https://learnblazinglyfast.tech) - Interactive CS, Algorithm & Machine Learning Visualizations
@@ -360,7 +360,7 @@
 
 ### Node
 
-* [Node School](http://nodeschool.io)
+* [Node School](https://nodeschool.io)
 * [Node.js Tutorial](https://www.tutlane.com/tutorial/nodejs) - tutlane
 * [Node.js Tutorial](https://www.w3schools.com/nodejs) - W3Schools
 * [Node.js Tutorial](https://www.scaler.com/topics/nodejs/) - Scaler Topics
@@ -380,14 +380,14 @@
 
 ### Ocaml
 
-* [Try Ocaml](http://try.ocamlpro.com)
+* [Try Ocaml](https://try.ocamlpro.com)
 
 
 ### PHP
 
 * [CodeBasics PHP](https://code-basics.com/languages/php)
 * [CodeCademy PHP](https://www.codecademy.com/learn/php)
-* [Learn PHP](http://www.learn-php.org)
+* [Learn PHP](https://www.learn-php.org)
 * [PHP tutorial](https://www.w3schools.com/php) - W3Schools
 
 
@@ -413,7 +413,7 @@
 * [Free Online Python Course for Beginners](https://code-basics.com/languages/python) - CodeBasics
 * [futurecoder](https://futurecoder.io) - Alex Hall
 * [How to Think Like a Computer Scientist: Learning with Python, Interactive Edition](https://runestone.academy/ns/books/published/thinkcspy/index.html) - Brad Miller, David Ranum
-* [Learn Python](http://www.learnpython.org)
+* [Learn Python](https://www.learnpython.org)
 * [Learn Python](https://codeshack.io/learn/python/) - CodeShack
 * [Learn Python Step by Step](https://techbeamers.com/python-tutorial-step-by-step/)
 * [Machine Learning with Python](https://www.freecodecamp.org/learn/machine-learning-with-python) - FreeCodeCamp
@@ -455,8 +455,8 @@
 
 * [A Brief Introduction to Ruby](https://markm208.github.io/rubybook) - Mark Mahoney
 * [CodeCademy Ruby](https://www.codecademy.com/learn/ruby)
-* [Ruby Koans](http://www.rubykoans.com)
-* [The Odin Project](http://www.theodinproject.com)
+* [Ruby Koans](https://www.rubykoans.com)
+* [The Odin Project](https://www.theodinproject.com)
 * [Try Ruby](https://ruby.github.io/TryRuby/)
 
 
@@ -502,7 +502,7 @@
 * [SQL Terminal Simulator](https://devops-daily.com/games/sql-terminal-simulator) - DevOps Daily
 * [SQL Tutorial](https://www.w3schools.com/sql) - W3Schools
 * [SQL Tutorial](https://www.scaler.com/topics/sql/) - Scaler Topics
-* [SQLBolt](http://sqlbolt.com)
+* [SQLBolt](https://sqlbolt.com)
 * [SQLMaxx Learn](https://sqlmaxx.com/learn-sql/)
 * [SQLZoo](https://sqlzoo.net/wiki/SQL_Tutorial)
 

@@ -76,6 +76,7 @@
 ### C
 
 * [C Introduction](https://a1lab.tech/c/introduction) - A1Lab
+* [C Programming](https://exerciseslol.com/code/c-basics) - eXercise
 * [C Tutorial](https://www.w3schools.com/c/) - W3Schools
 
 
@@ -337,6 +338,7 @@
 
 ### LaTeX
 
+* [LaTeX](https://exerciseslol.com/code/latex) - eXercise
 * [Learn LaTeX in 30 minutes](https://www.overleaf.com/learn/latex/Learn_LaTeX_in_30_minutes)
 
 
@@ -417,6 +419,7 @@
 * [Learn Python](https://codeshack.io/learn/python/) - CodeShack
 * [Learn Python Step by Step](https://techbeamers.com/python-tutorial-step-by-step/)
 * [Machine Learning with Python](https://www.freecodecamp.org/learn/machine-learning-with-python) - FreeCodeCamp
+* [Python Basics](https://exerciseslol.com/code/python-basics) - eXercise
 * [Python for Everybody - Interactive](https://runestone.academy/runestone/books/published/py4e-int/index.html) - Barbara Ericson
 * [Python Foundations](https://beginnercoder.net/learn/python-foundations) - BeginnerCoder
 * [Python Introduction](https://a1lab.tech/python/introduction) - A1Lab
@@ -490,6 +493,7 @@
 
 ### SQL
 
+* [Databases and SQL](https://exerciseslol.com/code/sql-databases) - eXercise
 * [Intro to SQL: Querying and managing data](https://www.khanacademy.org/computing/computer-programming/sql) - Khan Academy
 * [MySQL Tutorial](https://www.w3schools.com/MySQL/) - W3Schools
 * [MySQL Tutorial](https://www.mysqltutorial.org) - Anthony Pham (mysqltutorial.org)

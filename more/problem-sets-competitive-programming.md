@@ -132,6 +132,7 @@
 * [Dynamic A2OJ Ladder](https://a2oj.herokuapp.com)
 * [Edabit](https://edabit.com)
 * [Exercism](http://exercism.io)
+* [fede.day](https://fede.day/en/)
 * [Geeks For Geeks](https://practice.geeksforgeeks.org)
 * [Grind 75](https://www.techinterviewhandbook.org/grind75)
 * [Hacker.org](http://www.hacker.org)

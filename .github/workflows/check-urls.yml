@@ -47,20 +47,25 @@ jobs:
           separator: " "
           json: true
       - id: set-files
+        env:
+          ALL_CHANGED_FILES: ${{ steps.changed-files.outputs.all_changed_files }}
         run: |
-          echo "${{ steps.changed-files.outputs.all_changed_files }}"  \
-            | jq --raw-output '. | join(" ")'  \
-            | sed -e 's/^/files=/'  \
-            >> $GITHUB_OUTPUT
-          echo "${{ steps.changed-files.outputs.all_changed_files }}"  \
-            | jq --raw-output '. | length'  \
-            | sed -e 's/^/files-len=/'  \
-            >> $GITHUB_OUTPUT
+          printf '%s' "$ALL_CHANGED_FILES" \
+            | jq --raw-output '. | join(" ")' \
+            | sed -e 's/^/files=/' \
+            >> "$GITHUB_OUTPUT"
+          printf '%s' "$ALL_CHANGED_FILES" \
+            | jq --raw-output '. | length' \
+            | sed -e 's/^/files-len=/' \
+            >> "$GITHUB_OUTPUT"
       - id: set-matrix
+        env:
+          ALL_CHANGED_FILES: ${{ steps.changed-files.outputs.all_changed_files }}
         run: |
-          echo "{\"file\":${{ steps.changed-files.outputs.all_changed_files }}}"  \
-            | sed -e 's/^/matrix=/'  \
-            >> $GITHUB_OUTPUT
+          printf '%s' "$ALL_CHANGED_FILES" \
+            | jq -c '{file: .}' \
+            | sed -e 's/^/matrix=/' \
+            >> "$GITHUB_OUTPUT"
 
 
   check-urls:
@@ -92,10 +97,12 @@ jobs:
         # FILENAME takes the complete file path and strips everything before the final '/'
         # FILEPATH replaces all '/' with '-' in the file path since '/' is not allowed in upload artifact name
         # Due to a bug in actions/download-artifact, we need to rename README.md to BASE_README.md
+        env:
+          MATRIX_FILE: ${{ matrix.file }}
         run: |
-          echo "FILENAME=$(echo ${{ matrix.file }} | grep -oE '[a-zA-Z0-9_-]+(\.yml|\.md)')" >> "$GITHUB_OUTPUT"
+          echo "FILENAME=$(printf '%s' "$MATRIX_FILE" | grep -oE '[a-zA-Z0-9_-]+(\.yml|\.md)' || true)" >> "$GITHUB_OUTPUT"
 
-          file_path="${{ matrix.file }}"
+          file_path="$MATRIX_FILE"
           file_path="${file_path//\//-}"
 
           if [[ "$file_path" == "README.md" ]]; then
@@ -105,8 +112,10 @@ jobs:
           echo "FILEPATH=${file_path}" >> "$GITHUB_OUTPUT"
       - name: "Check URLs of file: ${{ matrix.file }}"
         if: ${{ endsWith(matrix.file, '.yml') || endsWith(matrix.file, '.md') }}
+        env:
+          MATRIX_FILE: ${{ matrix.file }}
         run: |
-          awesome_bot "${{ matrix.file }}" --allow-redirect --allow-dupe --allow-ssl || true;
+          awesome_bot "$MATRIX_FILE" --allow-redirect --allow-dupe --allow-ssl || true;
       - uses: actions/upload-artifact@v7
         with:
           name: ${{ steps.set-output.outputs.FILEPATH }}

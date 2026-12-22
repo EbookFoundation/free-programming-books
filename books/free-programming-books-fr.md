@@ -4,10 +4,12 @@
 * [1 - Non dépendant du langage](#1---non-dépendant-du-langage)
     * [Algorithmique](#algorithmique)
     * [IDE et éditeurs de texte](#ide-et-editeurs-de-texte)
+    * [Informatique générale](#informatique-générale)
     * [Logiciels libres](#logiciels-libres)
     * [Makefile](#makefile)
     * [Mathématiques](#mathématiques)
     * [Pédagogie pour les enfants et adolescents](#pédagogie-pour-les-enfants-et-adolescents)
+    * [Science des données](#science-des-données)
     * [Théorie des langages](#théorie-des-langages)
 * [Ada](#ada)
 * [Assembleur](#assembleur)
@@ -75,6 +77,11 @@
 * [Vim pour les humains](https://vimebook.com/fr) - Vincent Jousse (le livre n'est pas **gratuit** mais **à prix libre**)
 
 
+#### Informatique générale
+
+* [Introduction à l'informatique](https://uotinitiative.org/fr/en-introduction-to-computer-science-5j7de) - Jean-Claude Franchitti, `trl.:` Universal Open Textbook Initiative (HTML) (CC BY)
+
+
 #### Logiciels libres
 
 * [Histoires et cultures du Libre](https://archives.framabook.org/histoiresetculturesdulibre/) - Camille Paloque-Berges, Christophe Masutti, `edt.:` Framasoft (coll. Framabook) (HTML, EPUB, PDF) (CC BY)
@@ -98,6 +105,11 @@
 
 * [Activités débranchées](https://pixees.fr/?cat=612)
 * [Apprendre l'informatique sans ordinateur](https://interstices.info/enseigner-et-apprendre-les-sciences-informatiques-a-lecole/) - Tim Bell, Ian H. Witten, `trl.:` Mike Fellows
+
+
+#### Science des données
+
+* [Principes de la science des données](https://uotinitiative.org/fr/en-principles-of-data-science-3mzlg) - Shaun V. Ault, Soohyun Nam Liao, Larry Musolino, `trl.:` Universal Open Textbook Initiative (HTML) (CC BY-NC-SA)
 
 
 ### Ada

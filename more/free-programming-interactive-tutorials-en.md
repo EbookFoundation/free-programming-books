@@ -162,6 +162,7 @@
 
 ### Git
 
+* [Git & collaboration](https://coderigor.dev/courses/git) - CodeRigor
 * [git-game](https://github.com/git-game/git-game)
 * [git-game-v2](https://github.com/git-game/git-game-v2)
 * [Git Tutorial](https://www.w3schools.com/git/) - W3Schools
@@ -494,6 +495,7 @@
 * [MySQL Tutorial](https://www.w3schools.com/MySQL/) - W3Schools
 * [MySQL Tutorial](https://www.mysqltutorial.org) - Anthony Pham (mysqltutorial.org)
 * [Select Star SQL](https://selectstarsql.com) - Zi Chong Kao (CC BY-SA)
+* [SQL & relational data](https://coderigor.dev/courses/sql) - CodeRigor
 * [SQL at Codecademy](https://www.codecademy.com/courses/learn-sql)
 * [SQL Bun](https://sqlbun.fyi)
 * [SQL Introduction](https://a1lab.tech/sql/introduction) - A1Lab

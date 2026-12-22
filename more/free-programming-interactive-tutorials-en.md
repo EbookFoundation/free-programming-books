@@ -410,6 +410,7 @@
 * [futurecoder](https://futurecoder.io) - Alex Hall
 * [How to Think Like a Computer Scientist: Learning with Python, Interactive Edition](https://runestone.academy/ns/books/published/thinkcspy/index.html) - Brad Miller, David Ranum
 * [Learn Python](http://www.learnpython.org)
+* [Learn Python for data analytics, from zero to job-ready](https://skillancy.in/learn/python) - Skillancy
 * [Learn Python Step by Step](https://techbeamers.com/python-tutorial-step-by-step/)
 * [Machine Learning with Python](https://www.freecodecamp.org/learn/machine-learning-with-python) - FreeCodeCamp
 * [Python for Everybody - Interactive](https://runestone.academy/runestone/books/published/py4e-int/index.html) - Barbara Ericson
@@ -422,7 +423,6 @@
 * [Python Tutorial](https://www.w3schools.com/python) - W3Schools
 * [Python Tutorial](https://www.scaler.com/topics/python/) - Scaler Topics
 * [Python Tutorial](https://www.pythontutorial.net) - Anthony Pham (pythontutorial.net)
-* [Learn Python for data analytics, from zero to job-ready](https://skillancy.in/learn/python) - Skillancy
 * [Pythonlings](https://pythonlings.abhik.ai) - Abhik Sarkar
 * [Scientific Computing with Python Certification](https://www.freecodecamp.org/learn/scientific-computing-with-python/) - freeCodeCamp
 
@@ -486,6 +486,7 @@
 ### SQL
 
 * [Intro to SQL: Querying and managing data](https://www.khanacademy.org/computing/computer-programming/sql) - Khan Academy
+* [Learn SQL from basics to advanced](https://skillancy.in/learn/sql) - Skillancy
 * [MySQL Tutorial](https://www.w3schools.com/MySQL/) - W3Schools
 * [MySQL Tutorial](https://www.mysqltutorial.org) - Anthony Pham (mysqltutorial.org)
 * [Select Star SQL](https://selectstarsql.com) - Zi Chong Kao (CC BY-SA)
@@ -496,7 +497,6 @@
 * [SQL Terminal Simulator](https://devops-daily.com/games/sql-terminal-simulator) - DevOps Daily
 * [SQL Tutorial](https://www.w3schools.com/sql) - W3Schools
 * [SQL Tutorial](https://www.scaler.com/topics/sql/) - Scaler Topics
-* [SQL Tutorial: Learn SQL Basics to Advanced](https://skillancy.in/learn/sql) - Skillancy
 * [SQLBolt](http://sqlbolt.com)
 * [SQLMaxx Learn](https://sqlmaxx.com/learn-sql/)
 * [SQLZoo](https://sqlzoo.net/wiki/SQL_Tutorial)

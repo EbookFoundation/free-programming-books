@@ -9,6 +9,7 @@
     * [Makefile](#makefile)
     * [Mathématiques](#mathématiques)
     * [Pédagogie pour les enfants et adolescents](#pédagogie-pour-les-enfants-et-adolescents)
+    * [Science des données](#science-des-données)
     * [Théorie des langages](#théorie-des-langages)
 * [Ada](#ada)
 * [Assembleur](#assembleur)
@@ -104,6 +105,11 @@
 
 * [Activités débranchées](https://pixees.fr/?cat=612)
 * [Apprendre l'informatique sans ordinateur](https://interstices.info/enseigner-et-apprendre-les-sciences-informatiques-a-lecole/) - Tim Bell, Ian H. Witten, `trl.:` Mike Fellows
+
+
+#### Science des données
+
+* [Principes de la science des données](https://uotinitiative.org/fr/en-principles-of-data-science-3mzlg) - Shaun V. Ault, Soohyun Nam Liao, Larry Musolino, `trl.:` Universal Open Textbook Initiative (HTML) (CC BY-NC-SA)
 
 
 ### Ada

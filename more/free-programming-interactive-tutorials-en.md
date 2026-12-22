@@ -68,6 +68,7 @@
 ### Bash
 
 * [Bash Tutorial](https://www.w3schools.com/bash/) - W3Schools
+* [GameShell](https://github.com/phyver/GameShell) - Pierre Hyvernat, Rodolphe Lepigre
 * [Help messages will explain everything](https://explainshell.com) - explainshell
 * [Learn Shell Programming](http://www.learnshell.org) - learnshell
 
@@ -165,6 +166,7 @@
 * [git-game-v2](https://github.com/git-game/git-game-v2)
 * [Git Tutorial](https://www.w3schools.com/git/) - W3Schools
 * [Githug](https://github.com/Gazler/githug) (Tutorial in shell)
+* [Learn Git](https://learn-git.jrsjackson26.workers.dev) - Jonny Jackson
 * [Learn Git Branching](https://learngitbranching.js.org)
 * [Learn git concepts, not commands](https://dev.to/unseenwizzard/learn-git-concepts-not-commands-4gjc) - Nico Riedmann, Dev.to
 * [Learn Git with Bitbucket Cloud](https://www.atlassian.com/git/tutorials/learn-git-with-bitbucket-cloud)
@@ -223,6 +225,7 @@
 
 * [Interactive Vim Tutorial](https://openvim.com) - Henrik Huttunen
 * [nvim-edu](https://s3onghyun.github.io/nvim-edu/) - s3onghyun
+* [Vimtutor online](https://www.vimninja.com/vimtutor) - VimNinja
 
 
 #### Bootstrap
@@ -395,6 +398,7 @@
 
 ### PostgreSQL
 
+* [PostgreSQL Exercises](https://pgexercises.com) - Alisdair Owens (CC BY-SA)
 * [PostgreSQL Tutorial](https://www.postgresqltutorial.com)
 * [PostgreSQL Tutorial](https://www.w3schools.com/postgresql/) - W3Schools
 
@@ -410,6 +414,7 @@
 * [futurecoder](https://futurecoder.io) - Alex Hall
 * [How to Think Like a Computer Scientist: Learning with Python, Interactive Edition](https://runestone.academy/ns/books/published/thinkcspy/index.html) - Brad Miller, David Ranum
 * [Learn Python](http://www.learnpython.org)
+* [Learn Python](https://codeshack.io/learn/python/) - CodeShack
 * [Learn Python for data analytics, from zero to job-ready](https://skillancy.in/learn/python) - Skillancy
 * [Learn Python Step by Step](https://techbeamers.com/python-tutorial-step-by-step/)
 * [Machine Learning with Python](https://www.freecodecamp.org/learn/machine-learning-with-python) - FreeCodeCamp
@@ -418,6 +423,7 @@
 * [Python Introduction](https://a1lab.tech/python/introduction) - A1Lab
 * [Python Koans](https://github.com/gregmalcolm/python_koans)
 * [Python Pandas Tutorial: A Complete Introduction for Beginners](https://www.learndatasci.com/tutorials/python-pandas-tutorial-complete-introduction-for-beginners/) - George McIntire, Brendan Martin, Lauren Washington
+* [Python Practice Exercises for Beginners](https://converzent.com/academy/python/practice/) - Converzent Academy
 * [Python Programming Language](https://www.geeksforgeeks.org/python-programming-language/) - GeeksforGeeks
 * [Python Tutorial](https://www.tutlane.com/tutorial/python) - tutlane
 * [Python Tutorial](https://www.w3schools.com/python) - W3Schools
@@ -491,7 +497,9 @@
 * [MySQL Tutorial](https://www.mysqltutorial.org) - Anthony Pham (mysqltutorial.org)
 * [Select Star SQL](https://selectstarsql.com) - Zi Chong Kao (CC BY-SA)
 * [SQL at Codecademy](https://www.codecademy.com/courses/learn-sql)
+* [SQL Bun](https://sqlbun.fyi)
 * [SQL Introduction](https://a1lab.tech/sql/introduction) - A1Lab
+* [SQL Murder Mystery](https://mystery.knightlab.com) - Joon Park, Cathy He
 * [SQL Server Tutorial](https://www.tutlane.com/tutorial/sql-server) - tutlane
 * [SQL Teaching](https://www.sqlteaching.com)
 * [SQL Terminal Simulator](https://devops-daily.com/games/sql-terminal-simulator) - DevOps Daily

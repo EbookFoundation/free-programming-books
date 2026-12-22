@@ -6,7 +6,6 @@
 * [Flutter](#flutter)
 * [Golang](#golang)
 * [Gulp](#gulp)
-* [Haskell](#haskell)
 * [Java](#java)
     * [Spring](#spring)
 * [JavaScript](#javascript)
@@ -49,7 +48,6 @@
 ### Android
 
 * [Android Broadcast Podcast](https://soundcloud.com/android_broadcast) (Podcast)
-* [Android Dev](http://apptractor.ru/AndroidDev) (Podcast)
 
 
 ### Flutter
@@ -65,11 +63,6 @@
 ### Gulp
 
 * [Скринкаст по Gulp](http://learn.javascript.ru/screencast/gulp) - Илья Кантор (Screencast)
-
-
-### Haskell
-
-* [Бананы и Линзы](https://bananasandlenses.net)
 
 
 ### Java
@@ -115,7 +108,7 @@
 
 ### PHP
 
-* [Пятиминутка PHP](http://5minphp.ru) (Podcast)
+* [Пятиминутка PHP](https://5minphp.mave.digital) (Podcast)
 
 
 ### QA

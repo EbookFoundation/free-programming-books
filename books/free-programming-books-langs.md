@@ -745,7 +745,7 @@ Books on general-purpose programming that don't focus on a specific language are
 * [Getting Started with Erlang User's Guide](http://www.erlang.org/doc/getting_started/users_guide.html) (HTML)
 * [Learn You Some Erlang For Great Good](http://learnyousomeerlang.com) - Fred Hebert (HTML)
 * [Making reliable distributed systems in the presence of software errors](http://www.erlang.org/download/armstrong_thesis_2003.pdf) - Joe Armstrong (PDF)
-* [Stuff Goes Bad: Erlang in Anger](https://www.erlang-in-anger.com) - Fred Herbert (PDF)
+* [Stuff Goes Bad: Erlang in Anger](https://www.erlang-in-anger.com) - Fred Hebert (PDF)
 * [The Erlang Runtime System](https://blog.stenmans.org/theBeamBook) - Erik Stenman (HTML)
 
 
@@ -2416,7 +2416,7 @@ Books on general-purpose programming that don't focus on a specific language are
 * [The Rustc Book](https://doc.rust-lang.org/rustc) (HTML)
 * [The Rustonomicon](https://doc.rust-lang.org/nomicon) (HTML)
 * [Why Rust?](https://www.oreilly.com/content/why-rust) (HTML)
-* [Zero to Beginner Rust](https://dogukancengiz.com/assets/Zero-to-Beginner-Rust.pdf) - Muhammed Doğukan Cengiz (PDF)
+* [Zero to Beginner Rust](https://dogukancengiz.com/assets/files/zero-to-beginner-rust.pdf) - Muhammed Doğukan Cengiz (PDF)
 
 
 ### Sage
@@ -2560,6 +2560,7 @@ Books on general-purpose programming that don't focus on a specific language are
 * [Oracle Database Notes for Professionals](https://goalkicker.com/OracleDatabaseBook/OracleDatabaseNotesForProfessionals.pdf) Compiled from StackOverflow Documentation (PDF)
 * [Oracle8i Concepts: Chapter 15 - SQL and PL/SQL](https://docs.oracle.com/cd/A87860_01/doc/server.817/a76965/c14sqlpl.htm#5943) - Lefty Leverenz, Diana Rehfield, Cathy Baird (HTML)
 * [SQL For Web Nerds](http://philip.greenspun.com/sql/) - Philip Greenspun (HTML)
+* [SQL Interview Preparation Handbook](https://programmingvalley.com/book/sql-interview-preparation-handbook-from-basics-to-advanced/) - Amr Abdelkarem (PDF)
 * [SQL Notes for Professionals](http://goalkicker.com/SQLBook/) - Compiled from StackOverflow Documentation (PDF)
 * [SQL Queries Succinctly](https://www.syncfusion.com/ebooks/sql_queries_succinctly) - Nick Harrison (PDF)
 * [SQL Tutorial](https://www.scaler.com/topics/sql/) - Scaler

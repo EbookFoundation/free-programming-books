@@ -4,6 +4,7 @@
 * [1 - Non dépendant du langage](#1---non-dépendant-du-langage)
     * [Algorithmique](#algorithmique)
     * [IDE et éditeurs de texte](#ide-et-editeurs-de-texte)
+    * [Informatique générale](#informatique-générale)
     * [Logiciels libres](#logiciels-libres)
     * [Makefile](#makefile)
     * [Mathématiques](#mathématiques)
@@ -73,6 +74,11 @@
 
 * [Learn Vim Progressively](http://yannesposito.com/Scratch/fr/blog/Learn-Vim-Progressively/) - Yann Esposito
 * [Vim pour les humains](https://vimebook.com/fr) - Vincent Jousse (le livre n'est pas **gratuit** mais **à prix libre**)
+
+
+#### Informatique générale
+
+* [Introduction à l'informatique](https://uotinitiative.org/fr/en-introduction-to-computer-science-5j7de) - Jean-Claude Franchitti, `trl.:` Universal Open Textbook Initiative (HTML) (CC BY)
 
 
 #### Logiciels libres

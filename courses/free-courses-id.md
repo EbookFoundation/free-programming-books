@@ -6,6 +6,7 @@
 * [Bootstrap](#bootstrap)
 * [C / C++](#c--c)
 * [C#](#csharp)
+* [Cloud Computing](#cloud-computing)
 * [Construct](#construct)
 * [Dart](#dart)
 * [Desain dan Arsitektur](#desain-dan-arsitektur)
@@ -90,6 +91,11 @@
 * [Belajar C# C-Sharp Lengkap](https://www.youtube.com/playlist?list=PLYMJJHENUMwwiL91VnHhqV_Zy1LANgNVc) - Tech Tawar
 * [Belajar Pemrograman C#](https://www.youtube.com/playlist?list=PLuGFxya63u253zhOzhxanaSBNJ_UiIhUb) - Galih Pratama
 * [Tutorial Lengkap - Belajar Coding C# Programming untuk Pemula](https://www.youtube.com/playlist?list=PLa6D44cKrtoN9guvynhwiCIdUJ0CJkAMB) - Bimbingan Belajar Coding  
+
+
+### Cloud Computing
+
+* [Nimbus, belajar teknologi sambil main](https://nimbus.farhanaulianda.my.id) - Farhan Aulianda
 
 
 ### Construct

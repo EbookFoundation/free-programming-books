@@ -2482,7 +2482,9 @@ Books on general-purpose programming that don't focus on a specific language are
 * [Scheme 9 from Empty Space - First edition (2007)](https://unglue.it/work/506723/) - Nils M. Holm (PDF)
 * [Scheme Tutorial](http://www.cs.hut.fi/Studies/T-93.210/schemetutorial/)
 * [Simply Scheme: Introducing Computer Science](http://www.cs.berkeley.edu/~bh/ss-toc2.html) - B. Harvey, M. Wright
+* [Structure and Interpretation of Computer Programs - Eshkol Edition](https://sicp.eshkol.ai) - Harold Abelson, Gerald Jay Sussman, Julie Sussman, Eshkol Edition by Tsotchke Corporation (HTML, PDF, EPUB) (CC BY-SA)
 * [Teach Yourself Scheme in Fixnum Days](https://ds26gte.github.io/tyscheme/index-Z-H-1.html)
+* [The Little Eshkoler](https://little.eshkol.ai) - Tsotchke Corporation (HTML, PDF, EPUB)
 * [The Scheme Programming Language: Edition 3](http://www.scheme.com/tspl3/)
 * [The Scheme Programming Language: Edition 4](http://www.scheme.com/tspl4/)
 * [Write Yourself a Scheme in 48 Hours](https://en.wikibooks.org/wiki/Write_Yourself_a_Scheme_in_48_Hours) - Wikibooks

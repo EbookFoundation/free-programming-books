@@ -975,6 +975,7 @@ Kerridge (PDF) (email address *requested*, not required)
 * [SecOps Bit By Bit: Roadmap for First-Time CTOs and Startup Founders](https://leanpub.com/secops-bit-by-bit) - Alex Yarotsky (PDF) *(Leanpub account or valid email requested)*
 * [Security Engineering](https://www.cl.cam.ac.uk/~rja14/book.html)
 * [Security Essentials](https://learning.lpi.org/en/learning-materials/020-100/) -  by Linux Professional Institute (PDF)
+* [The Defender's Castle: A Free Cybersecurity Guide for Managers, Executives and Beginners](https://aiboom.uk/free-cybersecurity-book/) - Fas Mosleh (HTML, PDF) (CC BY-NC-ND)
 * [The Joy of Cryptography (2021)](https://joyofcryptography.com/pdf/book.pdf) - Mike Rosulek (PDF)
 * [The MoonMath Manual to zk-SNARKs](https://leastauthority.com/community-matters/moonmath-manual/) - Least Authority
 * [The SELINUX Coloring Book](https://github.com/mairin/selinux-coloring-book) -  Daniel J Walsh, Máirín Duffy (PDF) (CC BY-SA)

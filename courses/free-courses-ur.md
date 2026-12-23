@@ -9,6 +9,7 @@
 * [Figma](#figma)
 * [HTML and CSS](#html-and-css)
 * [Java](#java)
+* [n8n](#n8n)
 * [Next.js](#nextjs)
 * [Python](#python)
 
@@ -69,6 +70,11 @@
 ### Java
 
 * [Java Programming in Urdu/Hindi](https://www.youtube.com/playlist?list=PLU4yvac0MJbKs78u32MyVgYFg9d-6DYGL) - OnlineUstaad&rlm;
+
+
+### n8n
+
+* [n8n Urdu Mein Seekhein: Free Course, 7 Lessons](https://aiseason.tech/n8n-course-in-urdu) - Abdul Rahman Azam&rlm;
 
 
 ### Next.js

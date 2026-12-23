@@ -930,7 +930,7 @@ Books on general-purpose programming that don't focus on a specific language are
 * [Learn Haskell Fast and Hard](http://yannesposito.com/Scratch/en/blog/Haskell-the-Hard-Way/) - Yann Esposito
 * [Learn You a Haskell for Great Good](http://learnyouahaskell.com) - Miran Lipovača
 * [Parallel and Concurrent Programming in Haskell](https://www.oreilly.com/library/view/parallel-and-concurrent/9781449335939/) - Simon Marlow
-* [Real World Haskell](http://book.realworldhaskell.org) - Bryan O'Sullivan, Don Stewart, John Goerzen
+* [Real World Haskell](https://web.archive.org/web/20260310175111/https://book.realworldhaskell.org/) - Bryan O'Sullivan, Don Stewart, John Goerzen (HTML) *( :card_file_box: archived)*
 * [Speeding Through Haskell](http://www.sthaskell.com) - Arya Popescu
 * [The Haskell Road to Logic, Math and Programming](https://fldit-www.cs.tu-dortmund.de/~peter/PS07/HR.pdf) - Kees Doets, Jan van Eijck (PDF)
 * [The Haskell School of Music - From Signals to Symphonies](https://www.cs.yale.edu/homes/hudak/Papers/HSoM.pdf) - Paul Hudak (PDF)

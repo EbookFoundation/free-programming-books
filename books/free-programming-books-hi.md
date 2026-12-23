@@ -21,7 +21,7 @@
 
 ### <a id="cpp"></a>C++
 
-* [C++ Brief Notes \| Hindi](https://ehindistudy.com/2020/12/01/cpp-notes-in-hindi/) - Yugal Joshi
+* [C++ Brief Notes \| Hindi](https://web.archive.org/web/20260306015448/https://ehindistudy.com/2020/12/01/cpp-notes-in-hindi/) - Yugal Joshi *( :card_file_box: archived)*
 * [C++ in Hindi \| Hindi](https://www.bccfalna.com/IOC-AllEBooks/CPPinHindi.pdf) - Kuldeep Chand (PDF)
 * [C++ Introduction Book \| Hindi](https://ncsmindia.com/wp-content/uploads/2012/04/c++-hindi.pdf) - NCMS India (PDF)
 
@@ -50,8 +50,8 @@
 
 ### Linux
 
-* [Linux Commands \| Hindi](https://ehindistudy.com/2022/06/24/linux-commands-hindi/) - Vinay Bhatt
-* [Linux Explained \| Hindi](https://ehindistudy.com/2022/03/31/linux-hindi/) - Yugal Joshi
+* [Linux Commands \| Hindi](https://web.archive.org/web/20260417124614/https://ehindistudy.com/2022/06/24/linux-commands-hindi/) - Vinay Bhatt *( :card_file_box: archived)*
+* [Linux Explained \| Hindi](https://web.archive.org/web/20260422201059/https://ehindistudy.com/2022/03/31/linux-hindi/) - Yugal Joshi *( :card_file_box: archived)*
 * [Linux Guide \| Hindi](https://hindime.net/linux-kya-hai-hindi/) - Hindime.net
 * [Linux in Hindi \| Hindi](https://csestudies.com/linux-in-hindi/) - CSEStudies.com
 * [Linux Pocket Guide \| Hindi](https://ia800305.us.archive.org/27/items/LinuxPocketGuideInHindi/LinuxPocketGuideInHindi.pdf) - Ravishankar Shrivastav (PDF)

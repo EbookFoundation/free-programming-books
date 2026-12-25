@@ -231,6 +231,7 @@
 * [NextLeap](https://nextleap.app/online-compiler/java-programming)
 * [OneCompiler](https://onecompiler.com/java)
 * [Online Java Playground](https://labex.io/tutorials/java-online-java-playground-372914)
+* [Online Selenium Compiler (Java)](https://tools.codekru.com/selenium-compiler/java) - CodeKru
 * [OnlineGDB](https://www.onlinegdb.com/online_java_compiler)
 * [Programiz - Online Java Compiler](https://www.programiz.com/java-programming/online-compiler/)
 * [repl.it](https://repl.it) (_including a separate Java/Swing_)
@@ -340,6 +341,7 @@
 * [Python Tutor](https://pythontutor.com)
 * [Python.org Shell](https://www.python.org/shell)
 * [Pyxel Code Maker](https://kitao.github.io/pyxel/web/code-maker/) - Takashi Kitao
+* [Selenium Python Online Compiler](https://tools.codekru.com/selenium-compiler/python) - CodeKru
 * [SoloLearn](https://code.sololearn.com/python)
 * [Try Python](https://trypython.jcubic.pl) - Jakub T. Jankiewicz
 
@@ -445,6 +447,7 @@
 
 ### TypeScript
 
+* [Online Playwright Compiler](https://tools.codekru.com/playwright-compiler) - CodeKru
 * [Online TypeScript Compiler](https://coddy.tech/playground/typescript) - Coddy
 * [Playground](https://www.typescriptlang.org/play/index.html)
 * [StackBlitz](https://stackblitz.com/fork/typescript)

@@ -120,8 +120,10 @@
 
 ### Inteligencia Artificial
 
+* [Agentes y herramientas](https://pipelinelab.app/rutas/agentes) - Pipeline Lab Academy
 * [Generative AI para Principiantes .NET - Un Curso](https://github.com/microsoft/Generative-AI-for-beginners-dotnet/tree/main/translations/es) - Microsoft (GitHub)
 * [Prompt Engineering](https://andros.dev/cursos/0b34f378/prompt-engineering/1/introduccion/) - Andros Fenollosa
+* [RAG: respuestas con tus documentos](https://pipelinelab.app/rutas/rag-practico) - Pipeline Lab Academy
 
 
 ### LaTeX
@@ -272,6 +274,7 @@
 
 * [Derecho e Internet (2011)](http://ocw.uv.es/ciencias-sociales-y-juridicas/plant/Course_listing)
 * [Garantía y seguridad en sistemas y redes (2016)](https://ocw.unican.es/course/view.php?id=16)
+* [Seguridad de aplicaciones con LLM](https://pipelinelab.app/rutas/seguridad) - Pipeline Lab Academy
 * [Seguridad en Redes de Comunicación (2015)](https://ocw.unican.es/course/view.php?id=28)
 * [Seguridad en Redes de Comunicaciones (2011)](http://ocw.bib.upct.es/course/view.php?id=102)
 * [Seguridad en Sistemas Informáticos (2009)](http://ocw.uv.es/ingenieria-y-arquitectura/seguridad/Course_listing)

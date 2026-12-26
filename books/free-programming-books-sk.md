@@ -12,7 +12,7 @@
 
 #### Právo
 
-* [Zodpovednosť na internete](https://knihy.nic.cz) - Zodpovednosť na internete (PDF)
+* [Zodpovednosť na internete](https://husovec.eu/wp-content/uploads/simple-file-list/zodpovednost_na_internete.pdf) - Zodpovednosť na internete (PDF)
 
 
 #### Všeobecné programovanie

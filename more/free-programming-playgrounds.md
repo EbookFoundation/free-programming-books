@@ -421,6 +421,7 @@
 ### SQL
 
 * [Extends Class](https://extendsclass.com/sqlite-browser.html)
+* [Online SQL Compiler](https://onelatency.com/sql/playground) - OneLatency
 * [Online SQL Editor](https://www.programiz.com/sql/online-compiler) - Programiz
 * [Online SQL Editor](https://www.tutorialspoint.com/compilers/online-sql-editor.htm) - Tutorialspoint
 * [Oracle Live SQL](https://livesql.oracle.com)

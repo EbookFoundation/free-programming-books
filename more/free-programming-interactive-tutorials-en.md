@@ -411,6 +411,7 @@
 * [Data Analysis with Python Certification](https://www.freecodecamp.org/learn/data-analysis-with-python/) - freeCodeCamp
 * [Foundations of Python Programming](https://runestone.academy/ns/books/published/fopp/index.html) - Runestone Interactive
 * [Free Online Python Course for Beginners](https://code-basics.com/languages/python) - CodeBasics
+* [Free Python lessons](https://agentgames.io/lessons) - Agent Games
 * [futurecoder](https://futurecoder.io) - Alex Hall
 * [How to Think Like a Computer Scientist: Learning with Python, Interactive Edition](https://runestone.academy/ns/books/published/thinkcspy/index.html) - Brad Miller, David Ranum
 * [Learn Python](http://www.learnpython.org)

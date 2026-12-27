@@ -85,6 +85,7 @@
 
 ### Artificial Intelligence
 
+* [Agent Maze](https://wovi.world/agent-maze) - Wovi
 * [AI Agents Foundations](https://beginnercoder.net/learn/ai-agents) - BeginnerCoder
 * [Generative AI tutorial](https://www.geeksforgeeks.org/artificial-intelligence/generative-ai-tutorial/) - GeeksforGeeks
 

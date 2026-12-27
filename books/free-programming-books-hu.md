@@ -29,7 +29,7 @@
 
 ### Ada
 
-* [Az Ada programozási nyelv](http://mek.oszk.hu/01200/01256/index.phtml) - Kozics Sándor (PDF)
+* [Az Ada programozási nyelv](https://mek.oszk.hu/01200/01256/index.phtml) - Kozics Sándor (PDF)
 
 
 ### C
@@ -50,8 +50,8 @@
 
 ### Java
 
-* [CORBA-alapú elosztott alkalmazások](http://mek.oszk.hu/01400/01404/index.phtml) - Csizmazia Balázs (PDF)
-* [Fantasztikus programozás](http://mek.oszk.hu/00800/00889/index.phtml) - Bátfai Mária Erika, Bátfai Norbert (PDF)
+* [CORBA-alapú elosztott alkalmazások](https://mek.oszk.hu/01400/01404/index.phtml) - Csizmazia Balázs (PDF)
+* [Fantasztikus programozás](https://mek.oszk.hu/00800/00889/index.phtml) - Bátfai Mária Erika, Bátfai Norbert (PDF)
 * [Hálózati alkalmazások Java nyelven](http://mek.oszk.hu/01300/01304/index.phtml) - Csizmazia Anikó, Csizmazia Balázs (PDF)
 * [Hálózati alkalmazások készítése: CORBA, Java, WWW](http://mek.oszk.hu/01700/01750/index.phtml) - Csizmazia Balázs (PS)
 * [Java alapú webtechnológiák](http://www.ms.sapientia.ro/~manyi/index_java_techn.html) - Antal Margit (PDF)

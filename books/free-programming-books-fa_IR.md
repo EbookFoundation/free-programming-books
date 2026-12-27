@@ -29,7 +29,7 @@
 
 ### شبکه
 
-* [علم شبکه](http://networksciencebook.com) - آلبرت لازلو باراباسی
+* [علم شبکه](https://networksciencebook.com) - آلبرت لازلو باراباسی
 
 
 ### مهندسی نرم‌افزار
@@ -46,7 +46,7 @@
 
 ### HTML and CSS
 
-* [یادگیری پیکربندی با CSS&rlm;](http://fa.learnlayout.com)
+* [یادگیری پیکربندی با CSS&rlm;](https://fa.learnlayout.com)
 
 
 ### Java
@@ -57,7 +57,7 @@
 
 ### JavaScript
 
-* [جاوااسکریپت شیوا](http://eloquentjs.ir) - مارین هاوربک, مهران عفتی&rlm; (HTML)
+* [جاوااسکریپت شیوا](https://eloquentjs.ir) - مارین هاوربک, مهران عفتی&rlm; (HTML)
 * [ریکت جی اس](https://github.com/reactjs/fa.reactjs.org)
 * [یادگیری اصولی جاوااسکریپت](https://github.com/Mariotek/BetterUnderstandingOfJavascript)
 

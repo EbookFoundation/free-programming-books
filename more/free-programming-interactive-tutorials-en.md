@@ -430,6 +430,7 @@
 * [Python Tutorial](https://www.pythontutorial.net) - Anthony Pham (pythontutorial.net)
 * [Pythonlings](https://pythonlings.abhik.ai) - Abhik Sarkar
 * [Scientific Computing with Python Certification](https://www.freecodecamp.org/learn/scientific-computing-with-python/) - freeCodeCamp
+* [Write Your First Python Program](https://codingcaravan.org/try) - Coding Caravan
 
 
 ### Jupyter

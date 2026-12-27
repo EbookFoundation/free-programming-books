@@ -12,6 +12,7 @@
 * [LaTeX](#latex)
 * [Markdown](#markdown)
 * [Ofimática](#ofim&#x00E1;tica)
+* [PLC - Controladores lógicos programables](#plc---controladores-l&#x00F3;gicos-programables)
 * [Procesadores de lenguaje](#procesadores-de-lenguaje)
 * [Programación](#programaci&#x00F3;n)
 * [Programación Web & Móvil](#programaci&#x00F3;n-web--m&#x00F3;vil)
@@ -156,6 +157,12 @@
 * [VBA Access](https://www.pildorasinformaticas.es/course/vba-access) - Juan Díaz (Píldoras Informáticas)
 * [VBA Excel](https://www.pildorasinformaticas.es/course/vba-excel) - Juan Díaz (Píldoras Informáticas)
 * [Word Avanzado (2010)](https://www.pildorasinformaticas.es/course/word-avanzado-2010) - Juan Díaz (Píldoras Informáticas)
+
+
+### PLC - Controladores lógicos programables
+
+* [Curso de ladder (KOP) gratis con ejercicios](https://marchaparo.com/curso-ladder) - MarchaParo
+* [Curso de SCL gratis con ejemplos y ejercicios](https://marchaparo.com/curso-scl) - MarchaParo
 
 
 ### Procesadores de lenguaje

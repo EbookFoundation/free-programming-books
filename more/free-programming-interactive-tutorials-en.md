@@ -87,6 +87,7 @@
 
 * [AI Agents Foundations](https://beginnercoder.net/learn/ai-agents) - BeginnerCoder
 * [Generative AI tutorial](https://www.geeksforgeeks.org/artificial-intelligence/generative-ai-tutorial/) - GeeksforGeeks
+* [Zero to Coding Agent](https://www.colorgpt.io/coding-agent) - ColorGPT
 
 
 ### <a id="csharp"></a>C#

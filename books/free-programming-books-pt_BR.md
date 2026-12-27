@@ -392,6 +392,7 @@
 
 ### Lua
 
+* [Lua do Zero](https://github.com/kennedy-hkdv/ebook-lua-do-zero) - Kennedy (HTML) (CC BY)
 * [Manual de Referência de Lua 5.2](http://www.lua.org/manual/5.2/pt/)
 
 

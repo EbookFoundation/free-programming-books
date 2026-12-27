@@ -1,5 +1,6 @@
 ### Index
 
+* [C](#c)
 * [C++](#cpp)
 * [Go](#go)
 * [Java](#java)
@@ -13,6 +14,11 @@
 BEG - Новачок. Основи.       
 INT - Середній. Розширені можливості.       
 ADV - Просунутий. Тонкощі.
+
+
+### C
+
+* [Програмування STM32 мовою C](https://github.com/vim4all/Lectures_STM32_programming) - Богдан Пахалюк (Jupyter Notebook) (CC BY)
 
 
 ### <a id="cpp"></a>C++
@@ -37,6 +43,7 @@ ADV - Просунутий. Тонкощі.
 
 ### Python
 
+* [MicroPython на ESP32](https://github.com/vim4all/Lectures_MicroPython_for_ESP32) - Богдан Пахалюк (Jupyter Notebook) (CC BY)
 * [Python 2: Курс Молодого Бійця](http://www.vitaliypodoba.com/tutorials/python2-beginners-course/) - Віталій Подоба
 * [Мова програмування Python](https://stepik.org/course/101696) - Александр Руденко (Stepik) (BEG)
 * [Основи програмування на Python](https://courses.prometheus.org.ua/courses/KPI/Programming101/2015_T1/about) - Нікіта Павлюченко (email address *required*, phone number *required*)

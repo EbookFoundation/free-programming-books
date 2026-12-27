@@ -68,6 +68,7 @@
 ### Bash
 
 * [Bash Tutorial](https://www.w3schools.com/bash/) - W3Schools
+* [Endless Linux Practice](https://endlesslinuxpractice.com) - Ted
 * [GameShell](https://github.com/phyver/GameShell) - Pierre Hyvernat, Rodolphe Lepigre
 * [Help messages will explain everything](https://explainshell.com) - explainshell
 * [Learn Shell Programming](http://www.learnshell.org) - learnshell

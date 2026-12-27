@@ -647,7 +647,7 @@ Books on general-purpose programming that don't focus on a specific language are
 
 ### Coq
 
-> :information_source: (renamed) see [Rocq Prover](#roq-prover)
+> :information_source: (renamed) see [Rocq Prover](#rocq-prover)
 
 
 ### Crystal

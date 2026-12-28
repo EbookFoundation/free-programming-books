@@ -34,12 +34,12 @@
 
 #### React
 
-* [Початок роботи](https://uk.reactjs.org/docs/getting-started.html)
+* [Початок роботи](https://uk.react.dev/learn)
 
 
 ### Language Agnostic
 
-* [Дизайн-патерни - просто, як двері](https://designpatterns.andriybuday.com) - Андрій Будай
+* [Дизайн-патерни - просто, як двері](https://sites.google.com/site/designpatternseasy) - Андрій Будай
 
 
 ### PHP

@@ -273,6 +273,7 @@
 * [AWS Certified AI Practitioner (AIF-C01)](https://www.youtube.com/watch?v=WZeZZ8_W-M4) - Andrew Brown (FreeCodeCamp)
 * [Building RAG Agents with LLMs](https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-15+V1) - NVIDIA Deep Learning Institute **FREE FOR A LIMITED TIME**
 * [Community Computer Vision Course](https://huggingface.co/learn/computer-vision-course) - Hugging Face
+* [Computational Cognitive Science](https://modelsofmind.com/teaching/computational-cognitive-science/) - Eva Koroleva *( :construction: in process)*
 * [CS50’s Introduction to Artificial Intelligence with Python](https://cs50.harvard.edu/ai/) - Brian Yu, David J. Malan (Harvard OpenCourseWare and edX)
 * [Deep Reinforcement Learning Course](https://huggingface.co/learn/deep-rl-course) - Hugging Face
 * [Diffusion Course](https://huggingface.co/learn/diffusion-course) - Hugging Face
@@ -703,6 +704,8 @@
 * [Stanford CS 224N: Natural Language Processing with Deep Learning](https://www.youtube.com/playlist?list=PLoROMvodv4rOSH4v6133s9LFPRHjEmbmJ) (Stanford Online)
 * [Stanford CS230: Deep Learning](https://www.youtube.com/playlist?list=PLoROMvodv4rOABXSygHTsbvUz4G_YQhOb) (Stanford Online)
 * [Stanford CS234: Reinforcement Learning](https://web.stanford.edu/class/cs234) - Emma Brunskill
+* [Transformer architectures from BERT to diffusion](https://modelsofmind.com/teaching/transformer-architectures/) - Eva Koroleva *( :construction: in process)*
+* [Transformers from scratch to production](https://modelsofmind.com/teaching/transformers-from-scratch/) - Eva Koroleva *( :construction: in process)*
 * [UC Berkeley CS 188: Introduction to Artificial Intelligence](http://ai.berkeley.edu) - Dan Klein
 * [Unsupervised Feature Learning and Deep Learning](http://deeplearning.stanford.edu/tutorial)
 

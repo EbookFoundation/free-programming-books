@@ -22,18 +22,18 @@
 
 * [Квант безопасности](https://soundcloud.com/nikita-remezov) (Podcast)
 * [LinkMeUp](http://linkmeup.ru) (Podcast)
-* [Noise Security Bit](https://noisebit.podster.fm) (Podcast)
+* [Noise Security Bit](https://podster.fm/podcasts/noisebit) (Podcast)
 * [uWebDesign](https://uwebdesign.ru) (Podcast)
 
 
 ### Новости и Разработка ПО
 
 * [Две Столицы - Уютный подкаст IT панков](https://www.2capitals.space) (Podcast)
-* [Запуск завтра](https://libolibo.ru/zapuskzavtra) (Podcast)
+* [Запуск завтра](https://zapuskzavtra.com) (Podcast)
 * [Как делают игры](https://kdicast.com) (Podcast)
 * [Новый подкаст (2)_после правок.final.doc](https://newpodcast2.live) (Podcast)
 * [Радио-Т](https://radio-t.com) (Podcast)
-* [Разбор полётов](https://razbor-poletov.com) (Podcast)
+* [Разбор полётов](https://razborpoletov.mave.digital) (Podcast)
 * [Развлекательный IT подкаст](http://radioma.org) (Podcast)
 * [Слава + Паша](https://it.asm0dey.ru) (Podcast)
 * [CTOcast](http://ctocast.com) (Podcast)

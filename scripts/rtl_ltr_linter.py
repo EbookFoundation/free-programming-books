@@ -153,9 +153,12 @@ def split_by_span(text, base_ctx):
         9. " Text": segments.append((" Text", 'ltr')), stack: ['ltr']
 
         Resulting segments: [("Text ", 'ltr'), ("RTL ", 'rtl'), ("LTR", 'ltr'), (" RTL", 'rtl'), (" Text", 'ltr')]
+
+        >>> split_by_span('<SPAN DIR="LTR">CSS</Span> JavaScript', 'rtl')
+        [('CSS', 'ltr'), (' JavaScript', 'rtl')]
     """
     # Split the text based on <span> tags
-    tokens = re.split(r'(<span[^>]*dir=["\'](?:rtl|ltr)["\'][^>]*>|</span>)', text)
+    tokens = re.split(r'(<span[^>]*dir=["\'](?:rtl|ltr)["\'][^>]*>|</span>)', text, flags=re.IGNORECASE)
 
     # Initialize the stack with the base context
     stack = [base_ctx]

@@ -163,6 +163,7 @@ Books on general-purpose programming that don't focus on a specific language are
     * [Symfony](#symfony)
     * [Yii](#yii)
     * [Zend](#zend)
+* [Pine Script](#pine-script)
 * [PostgreSQL](#postgresql)
 * [PowerShell](#powershell)
 * [Processing](#processing)
@@ -1917,6 +1918,12 @@ Books on general-purpose programming that don't focus on a specific language are
 #### Zend
 
 * [Using Zend Framework 3](https://olegkrivtsov.github.io/using-zend-framework-3-book/html/)
+
+
+### Pine Script
+
+* [Pine Script v6 Reference Manual](https://www.tradingview.com/pine-script-reference/v6/) (HTML)
+* [Pine Script v6 User Manual](https://www.tradingview.com/pine-script-docs/) (HTML)
 
 
 ### PostgreSQL

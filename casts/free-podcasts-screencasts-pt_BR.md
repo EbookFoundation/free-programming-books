@@ -85,7 +85,7 @@
 * [Engineering Sessions S01](https://www.youtube.com/playlist?list=PLJ_lIzJ_Nd1TZ6i4HjMuBycyhwhUqlxtI) - Carlos Nogueira (DevOps) (podcast)
 * [Engineering Sessions S02](https://www.youtube.com/playlist?list=PLJ_lIzJ_Nd1RWTc9uSrl-5rprIQp6GIOZ) - Carlos Nogueira (DevOps) (podcast)
 * [Experience Podcast - Curso em Vídeo](https://www.youtube.com/playlist?list=PLHz_AreHm4dlAL49NfFvf7lUP2jrcMlYQ) (podcast)
-* [Grok Podcast](http://www.grokpodcast.com) (podcast)
+* [Grok Podcast](https://www.grokpodcast.com.br) (podcast)
 * [Hipsters Ponto Tech](https://hipsters.tech) (podcast)
 * [M1 Podcast](https://www.youtube.com/playlist?list=PLHA9dlpmDGwJJO2Q6eR60R7tjMidaEFY5) - Startup Life (podcast)
 * [NerdTech (Jovem Nerd)](https://jovemnerd.com.br/podcasts/nerdtech) (podcast)

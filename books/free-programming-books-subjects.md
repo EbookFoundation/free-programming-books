@@ -368,6 +368,7 @@ Books that cover a specific programming language can be found in the [BY PROGRAM
 * [Game Design with AGS](https://ensadi.github.io/AGSBook/) - Dave Ensminger, A. G. Madi
 * [Game Programming Patterns](https://gameprogrammingpatterns.com) - Bob Nystrom
 * [Level up your code with game programming patterns](https://resources.unity.com/games/level-up-your-code-with-game-programming-patterns) - Unity (HTML & PDF)
+* [Practical Game Programming](https://read.aupress.ca/read/practical-game-programming) - Harris Wang, Walter Ridgewell (HTML)
 * [Procedural Content Generation in Games](https://pcgbook.com) - Noor Shaker, Julian Togelius, Mark Nelson
 
 

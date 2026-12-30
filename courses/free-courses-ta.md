@@ -20,7 +20,7 @@
 * [Machine Learning](#machine-learning)
 * [MongoDB](#mongodb)
 * [Next JS](#next-js)
-* [Node JS](#node-js)   
+* [Node JS](#node-js)
 * [PHP](#php)
 * [Python](#python)
 * [R](#r)
@@ -135,7 +135,7 @@
 
 * [Git and GitHub (VCS) Full Course in Tamil](https://www.youtube.com/watch?v=dedPBP-SluA) - code io - Tamil
 
-  
+
 ### HTML and CSS
 
 * [CSS in Tamil](https://youtube.com/playlist?list=PL73Obo20O_7gGv4cLEOoqTF8_m8rPKyQh) - CyberDude Networks Pvt. Ltd.

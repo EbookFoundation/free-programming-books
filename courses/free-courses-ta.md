@@ -13,13 +13,14 @@
 * [Data Structures and Algorithms](#dsa)
 * [Express JS](#express-js)
 * [Flutter](#flutter)
+* [Git and GitHub](#git-and-github)
 * [HTML and CSS](#html-and-css)
 * [Java](#java)
 * [JavaScript](#javascript)
 * [Machine Learning](#machine-learning)
 * [MongoDB](#mongodb)
 * [Next JS](#next-js)
-* [Node JS](#node-js)
+* [Node JS](#node-js)    
 * [PHP](#php)
 * [Python](#python)
 * [R](#r)
@@ -130,6 +131,11 @@
 * [Flutter Tamil Tutorial 2021](https://www.youtube.com/playlist?list=PLUGtexIdLo5iGD_0Ds5-a-itWxMCF8r0E) - Theory Or Practical
 
 
+### Git and GitHub
+
+* [Git and GitHub (VCS) Full Course in Tamil](https://www.youtube.com/watch?v=dedPBP-SluA) - code io - Tamil
+
+  
 ### HTML and CSS
 
 * [CSS in Tamil](https://youtube.com/playlist?list=PL73Obo20O_7gGv4cLEOoqTF8_m8rPKyQh) - CyberDude Networks Pvt. Ltd.

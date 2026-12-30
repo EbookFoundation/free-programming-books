@@ -20,7 +20,7 @@
 * [Machine Learning](#machine-learning)
 * [MongoDB](#mongodb)
 * [Next JS](#next-js)
-* [Node JS](#node-js)    
+* [Node JS](#node-js)   
 * [PHP](#php)
 * [Python](#python)
 * [R](#r)

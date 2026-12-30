@@ -42,7 +42,7 @@
 * [Mobile People Talks](https://soundcloud.com/mobilepeopletalks) (Podcast)
 * [Podlodka](https://podlodka.io) (Podcast)
 * [Software Development podCAST](https://sdcast.ksdaemon.ru) (Podcast)
-* [The Art Of Programming](https://taop.mave.digital/) (Podcast)
+* [The Art Of Programming](https://taop.mave.digital) (Podcast)
 
 
 ### Android

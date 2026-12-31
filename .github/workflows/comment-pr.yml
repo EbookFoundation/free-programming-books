@@ -41,14 +41,22 @@ jobs:
       - name: 'Comment on PR'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_NUMBER: ${{ github.event.workflow_run.pull_requests[0].number }}
         run: |
+          if [ -z "$PR_NUMBER" ] || ! [[ "$PR_NUMBER" =~ ^[0-9]+$ ]]; then
+            echo "No valid pull request number found in workflow_run event."
+            exit 0
+          fi
+
           if [ -s error.log ]
           then
-            gh pr comment $(<PRurl) -b "Linter failed, fix the error(s):
-            \`\`\`
-            $(cat error.log)
-            \`\`\`"
-            gh pr edit $(<PRurl) --add-label "linter error"
+            {
+              printf '%s\n\n```\n' "Linter failed, fix the error(s):"
+              cat error.log
+              printf '\n```\n'
+            } > comment_body.txt
+            gh pr comment "$PR_NUMBER" --body-file comment_body.txt
+            gh pr edit "$PR_NUMBER" --add-label "linter error"
           else
-            gh pr edit $(<PRurl) --remove-label "linter error"
+            gh pr edit "$PR_NUMBER" --remove-label "linter error"
           fi

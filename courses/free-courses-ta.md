@@ -13,6 +13,7 @@
 * [Data Structures and Algorithms](#dsa)
 * [Express JS](#express-js)
 * [Flutter](#flutter)
+* [Git and GitHub](#git-and-github)
 * [HTML and CSS](#html-and-css)
 * [Java](#java)
 * [JavaScript](#javascript)
@@ -128,6 +129,11 @@
 * [Flutter in Tamil](https://www.youtube.com/playlist?list=PLBngtsPyn30HYEkmqIqZwvLl0c8zWqCtx) - Learn all in Tamil
 * [Flutter Tamil Tutorial](https://www.youtube.com/playlist?list=PL_hkki6Usyn4krz6wexRj1baFE-TWKVMb) - Techashonline
 * [Flutter Tamil Tutorial 2021](https://www.youtube.com/playlist?list=PLUGtexIdLo5iGD_0Ds5-a-itWxMCF8r0E) - Theory Or Practical
+
+
+### Git and GitHub
+
+* [Git and GitHub (VCS) Full Course in Tamil](https://www.youtube.com/watch?v=dedPBP-SluA) - code io - Tamil
 
 
 ### HTML and CSS

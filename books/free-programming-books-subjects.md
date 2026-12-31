@@ -631,6 +631,7 @@ Books that cover a specific programming language can be found in the [BY PROGRAM
 * [ORCCA: Open Resources for Community College Algebra](https://spaces.pcc.edu/pages/viewpage.action?pageId=52729944) - Portland Community College
 * [Paul's Online Notes: Algebra, Calculus I-III and Differential Equations](https://tutorial.math.lamar.edu) - Paul Dawkins @ Lamar University
 * [Second Course in Algebra](http://djm.cc/library/Second_Algebra_Hawkes_Luby_Touton_edited.pdf) - Herbert E. Hawkes, William A. Luby, Frank C. Touton (PDF)
+* [Tensor Geometry](https://eidolve.github.io/Tensor-Geometry/) - Shuxing Yang (HTML)
 
 
 #### Calculus

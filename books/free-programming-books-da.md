@@ -22,7 +22,7 @@
 
 ### <a id="cpp"></a>C++
 
-* [Notes about C++](http://people.cs.aau.dk/~normark/ap/index.html) - Kurt Nørmark (HTML)
+* [Notes about C++](https://people.cs.aau.dk/~normark/ap/index.html) - Kurt Nørmark (HTML)
 
 
 ### Java

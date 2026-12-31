@@ -146,6 +146,7 @@
 * [openHPI](https://open.hpi.de)
 * [Platzi](https://courses.platzi.com)
 * [Roadmap.sh](https://roadmap.sh)
+* [SkillBld](https://skillbld.com)
 * [The Odin Project](https://www.theodinproject.com)
 * [Udacity](https://www.udacity.com)
 

@@ -80,10 +80,6 @@
 * [C Tutorial](https://www.w3schools.com/c/) - W3Schools
 
 
-* [C# Tutorial](https://www.tutlane.com/tutorial/csharp) - tutlane
-* [C# Tutorial](https://www.w3schools.com/cs) - W3Schools
-
-
 ### Artificial Intelligence
 
 * [AI Agents Foundations](https://beginnercoder.net/learn/ai-agents) - BeginnerCoder

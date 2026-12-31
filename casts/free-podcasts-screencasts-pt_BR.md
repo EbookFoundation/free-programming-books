@@ -91,7 +91,7 @@
 * [NerdTech (Jovem Nerd)](https://jovemnerd.com.br/podcasts/nerdtech) (podcast)
 * [OsProgramadores](https://anchor.fm/osprogramadores) (podcast)
 * [Papinho Tech [Episódios Completos]](https://www.youtube.com/playlist?list=PLylCwvNCtoanRxj-mOOyC9PnD5Yb2P1-j) (podcast)
-* [PODebug](http://www.podebug.com) (podcast)
+* [PODebug](https://podebug.com) (podcast)
 * [PodProgramar](https://mundopodcast.com.br/podprogramar) (podcast)
 * [podTag](https://podtag.com.br) (podcast)
 * [Pull reCast](https://www.youtube.com/channel/UC4FvW-Q6kVLeZuvhGb4txrQ) - Alan Braz, Matheus Bitencourt (screencast)

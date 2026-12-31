@@ -229,7 +229,7 @@
 
 #### Ember.js
 
-* [Ember Weekend](https://emberweekend.com/episodes) - Chase McCarthy, Jonathan Jackson (podcast)
+* [Ember Weekend](https://web.archive.org/web/20211018050126/https://emberweekend.com/episodes) - Chase McCarthy, Jonathan Jackson (podcast) *( :card_file_box: archived)*
 * [The EmberMap Podcast](https://embermap.com/podcast) - Sam Selikoff, Ryan Toronto (podcast)
 
 
@@ -371,7 +371,7 @@
 
 * [Laravel News Podcast](https://podcast.laravel-news.com) -  Jacob Bennett, Michael Dyrynda, Eric L. Barnes (podcast)
 * [MageTalk - A Magento Podcast](https://magetalk.com) - Phillip Jackson, Kalen Jordan (podcast)
-* [PHP Podcasts](https://www.phppodcasts.com) - Jacob Bennett, Michael Dyrynda, Joel Clermont, Aaron Saray, Eric Van Johnson, John Congdon, Tom Rideout, Derick Rethans (podcast)
+* [PHP Podcasts](https://web.archive.org/web/20221129121511/https://www.phppodcasts.com/) - Jacob Bennett, Michael Dyrynda, Joel Clermont, Aaron Saray, Eric Van Johnson, John Congdon, Tom Rideout, Derick Rethans (podcast) *( :card_file_box: archived)*
 * [PHP Roundtable](https://www.phproundtable.com) - Sammy Kaye Powers (podcast)
 * [PHP Town Hall](https://phptownhall.com) - Ben Edmunds, Matt Trask (podcast)
 * [Sound of Symfony](http://www.soundofsymfony.com) - Magnus Nordlander, Tobias Nyholm (podcast)
@@ -397,7 +397,7 @@
 * [Python Tips](https://www.youtube.com/playlist?list=PLP8GkvaIxJP3ignHY_Dq7bFsvwzAcqZ1i) - Christopher Bailey (screencast)
 * [Talk Python To Me - A podcast on Python and related technologies](https://talkpython.fm) - Michael Kennedy (podcast)
 * [Teaching Python](https://www.teachingpython.fm) - Kelly Paredes, Sean Tibor (podcast)
-* [Test \& Code in Python](https://testandcode.com) - Brian Okken (podcast)
+* [Test \& Code in Python](https://pythontest.com/testandcode/) - Brian Okken (podcast)
 * [The Real Python Podcast](https://realpython.com/podcasts/rpp) - Christopher Bailey (podcast)
 * [TheNewBoston - Pygame (Python Game Development) Playlist](https://www.youtube.com/playlist?list=PL6gx4Cwl9DGAjkwJocj7vlc_mFU-4wXJq) - Bucky Roberts (screencast)
 * [TheNewBoston - Python 3.4 Programming Tutorials](https://www.youtube.com/playlist?list=PL6gx4Cwl9DGAcbMi1sH6oAMk4JHw91mC_) - Bucky Roberts (screencast)
@@ -431,4 +431,3 @@
 * [Swift by Sundell](https://www.swiftbysundell.com/podcast) - John Sundell (podcast)
 * [Swift over Coffee](https://podcasters.spotify.com/pod/show/swiftovercoffee) - Paul Hudson, Mikaela Caron (podcast)
 * [Swift Unwrapped](https://swiftunwrapped.github.io) - Jesse Squires, JP Simard (podcast)
-* [The Swift Community Podcast](https://www.swiftcommunitypodcast.org) - Kate Castellano, Paul Hudson, Chris Lattner, Bas Broek (podcast)

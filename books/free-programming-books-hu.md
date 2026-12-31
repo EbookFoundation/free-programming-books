@@ -39,7 +39,7 @@
 
 ### <a id="cpp"></a>C++
 
-* [Fejlett programozási technikák](http://www.ms.sapientia.ro/~manyi/teaching/c++/cpp.pdf) - Antal Margit (PDF)
+* [Fejlett programozási technikák](https://www.ms.sapientia.ro/~manyi/teaching/c++/cpp.pdf) - Antal Margit (PDF)
 
 
 ### HTML and CSS
@@ -54,9 +54,9 @@
 * [Fantasztikus programozás](https://mek.oszk.hu/00800/00889/index.phtml) - Bátfai Mária Erika, Bátfai Norbert (PDF)
 * [Hálózati alkalmazások Java nyelven](http://mek.oszk.hu/01300/01304/index.phtml) - Csizmazia Anikó, Csizmazia Balázs (PDF)
 * [Hálózati alkalmazások készítése: CORBA, Java, WWW](http://mek.oszk.hu/01700/01750/index.phtml) - Csizmazia Balázs (PS)
-* [Java alapú webtechnológiák](http://www.ms.sapientia.ro/~manyi/index_java_techn.html) - Antal Margit (PDF)
+* [Java alapú webtechnológiák](https://www.ms.sapientia.ro/~manyi/index_java_techn.html) - Antal Margit (PDF)
 * [Java programozás](https://nagygusztav.hu/pdf/java-programozas.pdf) - Nagy Gusztáv (PDF)
-* [Objektumorientált programozás](http://www.ms.sapientia.ro/~manyi/teaching/oop/oop.pdf) - Antal Margit (PDF)
+* [Objektumorientált programozás](https://www.ms.sapientia.ro/~manyi/teaching/oop/oop.pdf) - Antal Margit (PDF)
 * [Programozás III.](https://web.archive.org/web/20200113211428/http://www.sze.hu/~varjasin/publikaciok/Programozas_III.pdf) - Varjasi Norbert (PDF) *( :card_file_box: archived)*
 * [RMI](http://mek.oszk.hu/01200/01263/index.phtml) - Dékány Dániel (PDF)
 

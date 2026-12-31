@@ -42,7 +42,7 @@
 
 ### <a id="cpp"></a>C++
 
-* [ภาษา C++](http://marcuscode.com/lang/cpp) - MarcusCode
+* [ภาษา C++](https://marcuscode.com/lang/cpp) - MarcusCode
 
 
 ### Databases
@@ -66,7 +66,7 @@
 ### JavaScript
 
 * [จาวาสคริปต์เบื้องต้น](https://phyblas.hinaboshi.com/saraban/javascript) - Phyblas
-* [ภาษา JavaScript](http://marcuscode.com/lang/javascript) - MarcusCode
+* [ภาษา JavaScript](https://marcuscode.com/lang/javascript) - MarcusCode
 * [สอนพื้นฐาน JavaScript ทั้งหมดแบบจบในคลิปเดียว !!](https://www.youtube.com/watch?v=PGZ7QiKdumo) - BorntoDev
 * [สอน JavaScript](https://www.youtube.com/playlist?list=PL_xSQKvnccplgKmdtqizMGRh11witheTM) - Zinglecode
 
@@ -99,7 +99,7 @@
 ### Python
 
 * [ชีวิตคนช่างแสนสั้น เราไม่หวั่นใช้ python](https://phyblas.hinaboshi.com/saraban/python) - Phyblas
-* [ภาษา Python](http://marcuscode.com/lang/python) - MarcusCode
+* [ภาษา Python](https://marcuscode.com/lang/python) - MarcusCode
 * [สอน Python](https://www.youtube.com/playlist?list=PL_xSQKvnccpk1xciZgtt6xEstU7A6fcAp) - Zinglecode
 
 

@@ -12,7 +12,7 @@
 
 ### <a id="machine-learning"></a>Học máy
 
-* [Đắm chìm vào Học sâu](https://d2l.aivivn.com) - `trl.:` Nhóm dịch thuật Đắm chìm vào Học sâu (HTML)
+* [Đắm chìm vào Học sâu](https://vi.d2l.ai) - `trl.:` Nhóm dịch thuật Đắm chìm vào Học sâu (HTML)
 
 
 ### <a id="python"></a>Python

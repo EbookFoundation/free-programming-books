@@ -294,6 +294,7 @@
 #### Generative AI
 
 * [AI Agents for Beginners](https://www.youtube.com/playlist?list=PLlrxD0HtieHgKcRjd5-8DT9TbwdlDO-OC) - Microsoft Developer
+* [AIDAN Courses](https://aidan.agentcat.app/courses?lang=en) - Agent Cat (HTML, PDF)
 * [ChatGPT Prompt Engineering for Developers](https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/) - Andrew Ng, Isa Fulcher (DeepLearning.AI)
 * [Claude Code Fundamentals: prompting, not coding](https://www.youtube.com/watch?v=FU6900gZJvE) - Prompt It Yourself
 * [CS236: Deep Generative Models](https://www.youtube.com/playlist?list=PLoROMvodv4rPOWA-omMM6STXaWW4FvJT8) - Stefano Ermon (Stanford Online)

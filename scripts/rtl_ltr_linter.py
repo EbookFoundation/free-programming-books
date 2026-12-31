@@ -26,6 +26,9 @@ import yaml
 from bidi.algorithm import get_display
 
 
+DEFAULT_RTL_CHARS_PATTERN = r"[\u0590-\u08FF]"
+
+
 def load_config(path):
     """
     Loads configuration from the specified YAML file.
@@ -46,7 +49,7 @@ def load_config(path):
         'ltr_keywords': [],
         'ltr_symbols': [],
         'pure_ltr_pattern': r"^[\u0000-\u007F]+$",  # Matches ASCII characters (Basic Latin character)
-        'rtl_chars_pattern': r"[\u0590-\u08FF]",    # Matches Right-to-Left (RTL) characters (Arabic, Hebrew, etc.)
+        'rtl_chars_pattern': DEFAULT_RTL_CHARS_PATTERN,    # Matches Right-to-Left (RTL) characters (Arabic, Hebrew, etc.)
         'severity': {
             'bidi_mismatch': 'error',   # A difference between the displayed and logical order of text
             'keyword': 'warning',       # An LTR keyword (e.g., "HTML") in an RTL context might need an &rlm;
@@ -210,7 +213,8 @@ def lint_file(path, cfg):
 
     # Try to read the file content and handle potential errors
     try:
-        lines = open(path, encoding='utf-8').read().splitlines()
+        with open(path, encoding='utf-8') as f:
+            content = f.read()
     except Exception as e:
         return [f"::error file={path},line=1::Cannot read file: {e}"] # Return as a list of issues
 
@@ -233,6 +237,16 @@ def lint_file(path, cfg):
 
     # Determine the directionality context of the file (RTL or LTR) based on the filename
     file_direction_ctx = 'rtl' if is_rtl_filename(path) else 'ltr'
+
+    # Without div or span tags, an LTR file can only report mixed-direction text.
+    # Custom patterns may depend on segment boundaries, so only precheck the default.
+    if (file_direction_ctx == 'ltr'
+            and cfg['rtl_chars_pattern'] == DEFAULT_RTL_CHARS_PATTERN
+            and not rtl_char_re.search(content)
+            and not re.search(r'<(?:div|span)', content, re.IGNORECASE)):
+        return issues
+
+    lines = content.splitlines()
 
     # Stack to manage block-level direction contexts for nested divs.
     # Initialized with the file's base direction context.

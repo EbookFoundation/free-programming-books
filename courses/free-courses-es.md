@@ -53,6 +53,7 @@
 
 * [Almacenamiento de datos No Relacionales](https://ocw.unican.es/course/view.php?id=231)
 * [Aprende MongoDB NoSQL desde cero hasta nivel experto](https://www.youtube.com/playlist?list=PLyahFOLd43YRLaaoDKMUWS09xE8HqZAbE) - Luis Angel Monge (Ingenioteka)
+* [Aprende SQL](https://aprende101.com/sql/) - Braian Klos (Aprende101)
 * [Bases de Datos (2011)](https://ocw.unican.es/course/view.php?id=163)
 * [Curso SQL](https://www.pildorasinformaticas.es/course/curso-sql) - Juan Díaz (Píldoras Informáticas)
 * [Fundamentos de las bases de datos (2011)](https://ocw.ua.es/es/ingenieria-y-arquitectura/fundamentos-de-las-bases-de-datos-2011.html)
@@ -86,6 +87,7 @@
 
 ### Control de Versiones
 
+* [Aprende Git y GitHub](https://aprende101.com/git/) - Braian Klos (Aprende101)
 * [Contribuciones con Git](https://andros.dev/cursos/c6c1bd8a/contribuciones-con-git/1/introduccion/) - Andros Fenollosa
 * [Curso de Git y Github desde cero para principiantes](https://www.youtube.com/watch?v=3GymExBkKjE) - Brias Moure "MoureDev"
 * [Git & GitHub](https://www.pildorasinformaticas.es/course/curso-de-git-github) - Juan Díaz (Píldoras Informáticas)
@@ -171,6 +173,7 @@
 
 * [Aprende JavaScript](https://aprendejavascript.org) - Jonathan MirCha
 * [Aprende javascript](https://www.aprendejavascript.dev) - Miguel Ángel Durán "midudev"
+* [Aprende Python](https://aprende101.com/python/) - Braian Klos (Aprende101)
 * [Aprendemos JavaScript](https://www.freecodecamp.org/espanol/news/aprende-javascript-curso-completo-desde-cero/) - Estefania Cassingena Navone
 * [Common Lisp](https://andros.dev/cursos/873ef6dd/common-lisp/1/prologo/) - Andros Fenollosa
 * [Curso C#](https://www.pildorasinformaticas.es/course/curso-c) - Juan Díaz (Píldoras Informáticas)
@@ -222,6 +225,7 @@
 
 * [Angular: Convierte cualquier template HTML en una WebAPP - Gratis](https://www.udemy.com/course/html-hacia-angular/) - Fernando Herrera (Udemy)
 * [Aplicaciones Web Avanzadas (2014)](http://ocw.uv.es/ingenieria-y-arquitectura/aplicaciones-web-avanzadas/Course_listing)
+* [Aprende HTML y CSS](https://aprende101.com/html-css/) - Braian Klos (Aprende101)
 * [CSS Básico a Avanzado](https://www.pildorasinformaticas.es/course/css-avanzado-desde-0) - Juan Díaz (Píldoras Informáticas)
 * [Curso gratuito de JavaScript](https://argentinaprograma.com) - Fabricio Sodano (Argentina Programa)
 * [Curso gratuito de Next.js y Firebase](https://www.youtube.com/playlist?list=PLV8x_i1fqBw1VR86y4C72xMGJ8ifjBwJ6) - Miguel Ángel Durán «midudev»

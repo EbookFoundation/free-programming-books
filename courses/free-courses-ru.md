@@ -15,6 +15,7 @@
     * [React](#react)
 * [Julia](#julia)
 * [Kotlin](#kotlin)
+* [Machine Learning](#machine-learning)
 * [Perl](#perl)
 * [PHP](#php)
 * [PostgreSQL](#postgresql)
@@ -139,6 +140,13 @@ ADV - Продвинутый. Тонкости.
 * [Разработка Android-приложений на Kotlin](https://stepik.org/course/4792) - Stepik (BEG)
 * [Руководство по языку Kotlin](https://metanit.com/kotlin/tutorial/) - Metanit (BEG/INT)
 * [PRO Kotlin. Основы программирования](https://stepik.org/course/131507) - Stepik (BEG)
+
+
+### Machine Learning
+
+* [Архитектуры трансформеров от BERT до диффузии](https://modelsofmind.com/ru/teaching/transformer-architectures/) - Ева Королева (INT) *( :construction: in process)*
+* [Вычислительная когнитивная наука](https://modelsofmind.com/ru/teaching/computational-cognitive-science/) - Ева Королева (INT) *( :construction: in process)*
+* [Трансформеры с нуля до продакшена](https://modelsofmind.com/ru/teaching/transformers-from-scratch/) - Ева Королева (BEG) *( :construction: in process)*
 
 
 ### Perl

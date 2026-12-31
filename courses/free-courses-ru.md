@@ -176,6 +176,7 @@ ADV - Продвинутый. Тонкости.
 * [PROкод: HTTP и REST API на Python для начинающих](https://stepik.org/course/300030) - PROкод (Stepik) (BEG)
 * [Python: быстрый старт](http://dfedorov.spb.ru/python3) - Дмитрий Фёдоров (BEG)
 * [Python для начинающих](https://ru.code-basics.com/languages/python) - Code-basics (BEG)
+* [Python для офиса: автоматизация Excel и CSV](https://stepik.org/course/313967) - Максим Амиров (Stepik) (BEG)
 * [Python на практике: Каникулы Багги. Пайтландия](https://stepik.org/course/294049) - PROкод (Stepik) (BEG)
 * [Python: основы и применение](https://stepik.org/course/512) - Константин Зайцев, Антон Гардер (Stepik) (INT)
 * [Python с нуля для ЕГЭ по информатике](https://kodumka.ru/courses/python) - Кодумка (BEG)

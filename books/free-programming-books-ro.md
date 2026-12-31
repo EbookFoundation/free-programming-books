@@ -22,7 +22,7 @@
 
 ### HTML and CSS
 
-* [HTML](http://tutorialehtml.com/ro/introducere-in-html/)
+* [HTML](https://tutorialehtml.com/ro/introducere-in-html/)
 
 
 ### Javascript
@@ -37,7 +37,7 @@
 
 ### MySQL
 
-* [MySQL](http://profs.info.uaic.ro/~busaco/teach/courses/net/docs/mysql-ro.pdf) (PDF)
+* [MySQL](https://profs.info.uaic.ro/~busaco/teach/courses/net/docs/mysql-ro.pdf) (PDF)
 
 
 ### PHP
@@ -47,4 +47,4 @@
 
 ### Scratch
 
-* [Informatica Creativa](http://scratched.gse.harvard.edu/resources/informatica-creativa-0)
+* [Informatica Creativa](https://scratched.gse.harvard.edu/resources/informatica-creativa-0)

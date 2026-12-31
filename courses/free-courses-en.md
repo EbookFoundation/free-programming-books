@@ -262,6 +262,7 @@
 ### Artificial Intelligence
 
 * [Agents Course](https://huggingface.co/learn/agents-course/unit0/introduction) - Hugging Face
+* [AI Agent Reliability from Scratch](https://github.com/MonikaDvorackova/ai-agent-reliability-from-scratch) - Monika Dvořáčková
 * [AI Courses](https://software.intel.com/content/www/us/en/develop/topics/ai/training/courses.html) - Intel Corporation
 * [AI Engineering](https://amey-thakur.github.io/AI-ENGINEERING/) - Amey Thakur
 * [AI Fundamentals](https://www.udacity.com/course/ai-fundamentals--ud099) - Microsoft Azure (Udacity)

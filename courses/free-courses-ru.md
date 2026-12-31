@@ -171,6 +171,7 @@ ADV - Продвинутый. Тонкости.
 * ["Поколение Python": курс для начинающих](https://stepik.org/course/58852) - Тимур Гуев, Руслан Чаниев, Анри Табуев (Stepik) (BEG)
 * ["Поколение Python": курс для продвинутых](https://stepik.org/course/68343) - Тимур Гуев, Руслан Чаниев, Благотворительный фонд "Айкью Опшн" (Stepik) (INT)
 * [Программирование на Python](https://stepik.org/course/67) - Тимофей Бондарев, Павел Федотов (Stepik) (BEG)
+* [Gradual typing и аннотации типов в Python](https://stepik.org/course/269616) - Кирилл Стаценко (Stepik) (INT)
 * [PROкод: курс по Python для начинающих](https://stepik.org/course/223120) - PROкод (Stepik) (BEG)
 * [PROкод: продвинутый курс по Python](https://stepik.org/course/225142) - PROкод (Stepik) (INT)
 * [PROкод: HTTP и REST API на Python для начинающих](https://stepik.org/course/300030) - PROкод (Stepik) (BEG)

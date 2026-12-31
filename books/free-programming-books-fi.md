@@ -44,7 +44,7 @@
 ### Java
 
 * [Olio-ohjelmointi Javalla](http://urn.fi/URN:ISBN:978-952-265-754-1) - Antti Herala, Erno Vanhala, Uolevi Nikula (PDF)
-* [Sopimuspohjainen olio-ohjelmointi Java-kielellä](http://staff.cs.utu.fi/staff/jouni.smed/SHR07-SPOO.pdf) - Jouni Smed, Harri Hakonen, Timo Raita (PDF)
+* [Sopimuspohjainen olio-ohjelmointi Java-kielellä](https://staff.cs.utu.fi/staff/jouni.smed/SHR07-SPOO.pdf) - Jouni Smed, Harri Hakonen, Timo Raita (PDF)
 
 
 ### JavaScript
@@ -73,7 +73,7 @@
 * [Python 2](https://fi.wikibooks.org/wiki/Python_2) - Wikikirjasto
 * [Python 3](https://fi.wikibooks.org/wiki/Python_3) - Wikikirjasto
 * [Python 3 – ohjelmointiopas](http://urn.fi/URN:ISBN:978-952-214-970-1) - Erno Vanhala, Uolevi Nikula (PDF)
-* [Python-ohjelmointi](http://www.ohjelmointiputka.net/oppaat/opas.php?tunnus=python3_01)
+* [Python-ohjelmointi](https://www.ohjelmointiputka.net/oppaat/opas.php?tunnus=python3_01)
 
 
 ### R

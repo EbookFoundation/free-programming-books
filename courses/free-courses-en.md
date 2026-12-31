@@ -75,6 +75,7 @@
 * [Julia](#julia)
 * [Kotlin](#kotlin)
 * [Kubernetes](#kubernetes)
+* [Lean](#lean)
 * [Linux](#linux)
 * [Lua](#lua)
 * [Machine Learning](#machine-learning)
@@ -1383,6 +1384,11 @@
 * [Kubernetes Full Course in 7 Hours](https://www.youtube.com/watch?v=0j-iIW3_sbg) - Edureka
 * [Kubernetes Tutorial for Beginners](https://www.youtube.com/playlist?list=PLy7NrYWoggjziYQIDorlXjTvvwweTYoNC) - TechWorld with Nana
 * [Kubernetes Tutorial for Beginners](https://www.youtube.com/playlist?list=PL9ooVrP1hQOF907pPru97cKY9nKwOrDTP) - edureka!
+
+
+### Lean
+
+* [Lean 4 from Scratch: free Lean 4 course for beginners](https://www.youtube.com/playlist?list=PLDYDbr2AVILY) - Jannes Stubbemann
 
 
 ### Linux

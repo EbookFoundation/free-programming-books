@@ -124,7 +124,11 @@ BRACKET_CONTENT_RE = re.compile(r'''
 
 def split_by_span(text, base_ctx):
     """
-    Splits text into segments based on nested <span> tags with dir attributes.
+    Splits text into segments based on nested <span> tags.
+    Spans without a direction inherit their parent's direction.
+
+    >>> split_by_span('<span dir="rtl"><span>Intro</span> HTML</span> CSS', 'ltr')
+    [('Intro', 'rtl'), (' HTML', 'rtl'), (' CSS', 'ltr')]
 
     Args:
         text (str): The input string to split.
@@ -155,7 +159,7 @@ def split_by_span(text, base_ctx):
         Resulting segments: [("Text ", 'ltr'), ("RTL ", 'rtl'), ("LTR", 'ltr'), (" RTL", 'rtl'), (" Text", 'ltr')]
     """
     # Split the text based on <span> tags
-    tokens = re.split(r'(<span[^>]*dir=["\'](?:rtl|ltr)["\'][^>]*>|</span>)', text)
+    tokens = re.split(r'(<span\b[^>]*>|</span>)', text, flags=re.IGNORECASE)
 
     # Initialize the stack with the base context
     stack = [base_ctx]
@@ -163,31 +167,19 @@ def split_by_span(text, base_ctx):
     # Initialize the segments
     segments = []
 
-    # for each token
-    for tok in tokens:
-
-        # Skip empty tokens
+    # re.split puts the captured tags at odd indexes and text at even ones.
+    for index, tok in enumerate(tokens):
         if not tok:
             continue
-
-        # Check if the token is an opening <span> tag with a dir attribute
-        m = SPAN_DIR_RE.match(tok)
-
-        # If so, push the new context onto the stack
-        if m:
-            stack.append(m.group(1).lower()); continue
-        
-        # If the token is a closing </span> tag
-        if tok.lower() == '</span>':
-
-            # Pop the last context from the stack
-            if len(stack) > 1: stack.pop()
-            continue
-
-        # Otherwise, if the token is not a span tag, it's a text segment.
-        # So, we need to append the tuple (segment, current context) to segments[]
-        # Where the current context is the top element of the stack.
-        segments.append((tok, stack[-1]))
+        if index % 2 == 0:
+            segments.append((tok, stack[-1]))
+        elif tok.lower() == '</span>':
+            if len(stack) > 1:
+                stack.pop()
+        else:
+            # Every opening span needs a stack entry, even without dir.
+            m = SPAN_DIR_RE.match(tok)
+            stack.append(m.group(1).lower() if m else stack[-1])
 
     # return the list of tuples
     return segments

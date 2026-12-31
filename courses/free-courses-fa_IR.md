@@ -108,6 +108,7 @@
 ### Network
 
 * [درک مقدماتی شبکه](https://www.youtube.com/playlist?list=PL-tKrPVkKKE00meXoxmIy6EgldK5XE-Z) - Jadi Mirmirani&rlm;
+* [دوره CCNA 200-301](https://packetspan.com/fa/learn) - SamNet Technologies (PacketSpan)&rlm;
 
 
 ### PHP

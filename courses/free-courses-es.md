@@ -109,6 +109,7 @@
 
 ### Frameworks
 
+* [Curso de Spring Boot desde cero](https://www.codeja.dev/courses/curso-de-spring-introduccion-a-spring-boot) - CodeJa (cuenta requerida)
 * [Curso Django](https://www.pildorasinformaticas.es/course/django) - Juan Díaz (Píldoras Informáticas)
 * [Curso Spring](https://www.pildorasinformaticas.es/course/curso-spring) - Juan Díaz (Píldoras Informáticas)
 * [Django](https://andros.dev/cursos/b74c1a3c/django/1/introduccion/) - Andros Fenollosa
@@ -174,6 +175,7 @@
 * [Aprendemos JavaScript](https://www.freecodecamp.org/espanol/news/aprende-javascript-curso-completo-desde-cero/) - Estefania Cassingena Navone
 * [Common Lisp](https://andros.dev/cursos/873ef6dd/common-lisp/1/prologo/) - Andros Fenollosa
 * [Curso C#](https://www.pildorasinformaticas.es/course/curso-c) - Juan Díaz (Píldoras Informáticas)
+* [Curso de Java desde cero](https://www.codeja.dev/courses/curso-de-java-introduccion-a-la-programacion-java) - CodeJa (cuenta requerida)
 * [Curso de Javascript](https://edutin.com/curso-de-javascript-4284) - (Edutin Academy)
 * [Curso de JavaScript Gratis](https://codigofacilito.com/cursos/javascript) - Código Facilito
 * [Curso de PHP/MySQL](https://www.youtube.com/playlist?list=PLU8oAlHdN5BkinrODGXToK9oPAlnJxmW_) - Juan Díaz (Píldoras informáticas)

@@ -203,6 +203,7 @@
 * [神经网络与深度学习](https://nndl.github.io) - 邱锡鹏
 * [游戏策划实务即用的 AI · Claude Code 活用法](https://github.com/eremes81/game-design-ai-practice-zh-hans) - 李旼洙
 * [遊戲策劃實務即用的 AI · Claude Code 活用法](https://github.com/eremes81/game-design-ai-practice-zh-hant) - 李旼洙
+* [Agent Harness 2027: 编排高级人工智能系统](https://busson.github.io/agent_harness_2027/zh/) - Antonio Busson
 
 
 ### 软件开发方法

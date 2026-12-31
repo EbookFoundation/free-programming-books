@@ -85,6 +85,7 @@
 ### Python
 
 * [پایتون به پارسی](https://web.archive.org/web/20230602123214/https://python.coderz.ir/) - سعید درویش&rlm; (HTML) *( :card_file_box: archived)*
+* [پروژه عددی با پایتون](https://github.com/sharifpr-ir/python-numerical-project-guide) - شریف پروژه (CC BY&rlm;)
 * [ترجمه آزاد کتاب Asyncio in Python&rlm;](https://github.com/ftg-iran/aip-persian)
 * [ترجمه آزاد کتاب ThinkPython&rlm;](https://github.com/ThinkPythonPersian/thinkbook) - جمعی از مترجمان
 

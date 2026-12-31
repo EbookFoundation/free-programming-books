@@ -53,13 +53,13 @@ jobs:
       env:
         GH_TOKEN: ${{ github.token }}
       
-    # Check if any changed file is in ar, he, fa, ur
+    # Match RTL language suffixes such as -ar.md and -fa_IR.md.
     - name: Check for RTL language file changes
       id: rtl_lang_files
       run: |
         RTL_CHANGED=false
         for f in ${{ steps.changed_md_files.outputs.all_changed_files }}; do
-          if [[ "$f" =~ (ar|he|fa|ur) ]]; then
+          if [[ "$f" =~ [-_](ar|he|fa|ur)([-_][A-Za-z]{2})?\.md$ ]]; then
             RTL_CHANGED=true
             break
           fi

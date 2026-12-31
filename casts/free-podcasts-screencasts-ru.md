@@ -34,7 +34,7 @@
 * [Новый подкаст (2)_после правок.final.doc](https://newpodcast2.live) (Podcast)
 * [Радио-Т](https://radio-t.com) (Podcast)
 * [Разбор полётов](https://razborpoletov.mave.digital) (Podcast)
-* [Развлекательный IT подкаст](http://radioma.org) (Podcast)
+* [Развлекательный IT подкаст](https://podster.fm/podcasts/radioma) (Podcast)
 * [Слава + Паша](https://it.asm0dey.ru) (Podcast)
 * [CTOcast](http://ctocast.com) (Podcast)
 * [DevZen Podcast](https://devzen.ru) (Podcast)
@@ -42,7 +42,7 @@
 * [Mobile People Talks](https://soundcloud.com/mobilepeopletalks) (Podcast)
 * [Podlodka](https://podlodka.io) (Podcast)
 * [Software Development podCAST](https://sdcast.ksdaemon.ru) (Podcast)
-* [The Art Of Programming](https://theartofprogramming.podbean.com) (Podcast)
+* [The Art Of Programming](https://taop.mave.digital) (Podcast)
 
 
 ### Android
@@ -81,7 +81,7 @@
 * [Фронтенд юность](https://soundcloud.com/frontend_u) (Podcast)
 * [CSSSR](https://soundcloud.com/csssr) (Podcast)
 * [Devschacht](https://soundcloud.com/devschacht) (Podcast)
-* [Frontflip](http://frontflip.me) (Podcast)
+* [Frontflip](https://castbox.fm/channel/id21790) (Podcast)
 * [JavaScript для начинающих](http://www.magisters.org/education/course/js-for-beginners) (Screencast)
 * [RadioJS](http://radiojs.ru) (Podcast)
 * [UnderJS podcast](https://underjs.ru) (Podcast)

@@ -45,7 +45,7 @@
 
 ### Java
 
-* [বাংলায় জাভা প্রোগ্রামিং শেখার কোর্স](http://java.howtocode.dev) - Bazlur Rahman, et al. (howtocode.dev)
+* [বাংলায় জাভা প্রোগ্রামিং শেখার কোর্স](https://java.howtocode.dev) - Bazlur Rahman, et al. (howtocode.dev)
 
 
 ### JavaScript

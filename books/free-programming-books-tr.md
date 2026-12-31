@@ -116,6 +116,7 @@
 ### JavaScript
 
 * [Learn JavaScript](https://javascript.sumankunwar.com.np/tr) - Suman Kumar, Github Contributors (HTML, PDF)
+* [Modern JavaScript Eğitimi](https://tr.javascript.info) - Ilya Kantor (HTML)
 
 
 ### LaTeX
@@ -140,6 +141,7 @@
 ### Python
 
 * [Python ile Programlamaya Giriş](https://pitonca.com/haluktanrikulu/kitap/Python%20Programlama%20_%20Haluk%20Tanr%C4%B1kulu.pdf) - Haluk Tanrıkulu - Python 3 (PDF)
+* [Python Öğreticisi](https://docs.python.org/tr/3/tutorial/) - Python Software Foundation (HTML)
 * [Python Programlama Dili](https://web.archive.org/web/20191220075828/https://python-istihza.yazbel.com/) - YazBel Yazılım Belgelendirme Projesi - Python 3 *( :card_file_box: archived)*
 
 

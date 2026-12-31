@@ -21,13 +21,13 @@
 
 ### HTML and CSS
 
-* [Aprenda o layout de CSS](http://pt-pt.learnlayout.com)
+* [Aprenda o layout de CSS](https://pt-pt.learnlayout.com)
 
 
 ### LaTeX
 
 * [Uma não tão pequena introdução ao LaTeX](http://alfarrabio.di.uminho.pt/~albie/lshort/pt-lshort.pdf) - Tobias Oetiker, Hubert Partl, Irene Hyna, Elisabeth Schlegl, `trl.:` Alberto Simões (PDF)
-* [Uma não tão pequena introdução ao LATEX 2ε](http://www.ctan.org/tex-archive/info/lshort/portuguese)
+* [Uma não tão pequena introdução ao LATEX 2ε](https://www.ctan.org/tex-archive/info/lshort/portuguese)
 
 
 ### Prolog
@@ -37,4 +37,4 @@
 
 ### Python
 
-* [Python Para Todos: Explorando Dados com Python 3](http://do1.dr-chuck.com/pythonlearn/PT_br/pythonlearn.pdf) - Charles Russell Severance (PDF) [(EPUB)](http://do1.dr-chuck.com/pythonlearn/PT_br/pythonlearn.epub)
+* [Python Para Todos: Explorando Dados com Python 3](https://do1.dr-chuck.com/pythonlearn/PT_br/pythonlearn.pdf) - Charles Russell Severance (PDF) [(EPUB)](https://do1.dr-chuck.com/pythonlearn/PT_br/pythonlearn.epub)

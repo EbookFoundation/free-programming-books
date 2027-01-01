@@ -102,7 +102,9 @@ BOOK_ITEM_RE = re.compile(
 HTML_DIR_ATTR_RE = re.compile(r"dir\s*=\s*(['\"])(rtl|ltr)\1", re.IGNORECASE)
 
 # Regex to find <span> tags with a dir attribute
-SPAN_DIR_RE = re.compile(r'<span[^>]*dir=["\'](rtl|ltr)["\'][^>]*>', re.IGNORECASE)
+# Skip quoted attribute values so text like title="dir = 'rtl'" is not a direction.
+SPAN_PREFIX = r"""<span\b(?:[^>"']|"[^"]*"|'[^']*')*?\sdir\s*=\s*["']"""
+SPAN_DIR_RE = re.compile(SPAN_PREFIX + r"""(rtl|ltr)["'][^>]*>""", re.IGNORECASE)
 
 # Regex to identify inline code (text enclosed in single backticks)
 INLINE_CODE_RE = re.compile(r'^`.*`$')
@@ -154,11 +156,13 @@ def split_by_span(text, base_ctx):
 
         Resulting segments: [("Text ", 'ltr'), ("RTL ", 'rtl'), ("LTR", 'ltr'), (" RTL", 'rtl'), (" Text", 'ltr')]
 
-        >>> split_by_span('<SPAN DIR="LTR">CSS</Span> JavaScript', 'rtl')
+        >>> split_by_span('<SPAN DIR = "LTR" data-dir = "rtl">CSS</Span> JavaScript', 'rtl')
         [('CSS', 'ltr'), (' JavaScript', 'rtl')]
     """
     # Split the text based on <span> tags
-    tokens = re.split(r'(<span[^>]*dir=["\'](?:rtl|ltr)["\'][^>]*>|</span>)', text, flags=re.IGNORECASE)
+    tokens = re.split(
+        r'(' + SPAN_PREFIX + r"""(?:rtl|ltr)["'][^>]*>|</span>)""", text, flags=re.IGNORECASE
+    )
 
     # Initialize the stack with the base context
     stack = [base_ctx]

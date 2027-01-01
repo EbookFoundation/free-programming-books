@@ -412,7 +412,7 @@
 * [Go 语法树入门](https://github.com/chai2010/go-ast-book)
 * [Go 语言标准库](https://github.com/polaris1119/The-Golang-Standard-Library-by-Example)
 * [Go 语言高级编程（Advanced Go Programming）](https://github.com/chai2010/advanced-go-programming-book)
-* [Go 语言设计与实现](https://draveness.me/golang) - draveness
+* [Go 语言设计与实现](https://draven.co/golang/) - draveness
 * [Go 语言实战笔记](https://github.com/rujews/go-in-action-notes)
 * [Go 指南](https://web.archive.org/web/20251210000637/https://tour.go-zh.org/list) (《A Tour of Go》中文版) *( :card_file_box: archived)*
 * [Go Web 编程](https://astaxie.gitbooks.io/build-web-application-with-golang/content/zh/) - astaxie

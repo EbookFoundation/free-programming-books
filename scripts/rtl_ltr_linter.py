@@ -23,7 +23,7 @@ import os
 import argparse
 import re
 import yaml
-from bidi.algorithm import get_display
+from bidi import get_display
 
 
 def load_config(path):

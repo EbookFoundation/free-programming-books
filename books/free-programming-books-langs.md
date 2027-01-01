@@ -2393,6 +2393,7 @@ Books on general-purpose programming that don't focus on a specific language are
 
 * [A Gentle Introduction To Rust](https://stevedonovan.github.io/rust-gentle-intro) - Steve J Donovan (HTML)
 * [Asynchronous Programming in Rust](https://rust-lang.github.io/async-book) (HTML)
+* [Bitcoin 2050 Cookbook](https://bitcoin2050.org/cookbook/) - Mounir R'Quiba (HTML)
 * [Easy Rust](https://dhghomon.github.io/easy_rust/) - David McLeod (HTML, PDF)
 * [Effective Rust](https://www.lurklurk.org/effective-rust) - David Drysdale (HTML, PDF)
 * [From JavaScript to Rust ebook](https://github.com/wasmflow/node-to-rust/raw/HEAD/from-javascript-to-rust.pdf) - Jarrod Overson (PDF)

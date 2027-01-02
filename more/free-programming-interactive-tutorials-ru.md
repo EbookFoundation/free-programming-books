@@ -5,6 +5,7 @@
 * [Git](#git)
 * [Go](#go)
 * [Python](#python)
+* [Rust](#rust)
 * [Solidity](#solidity)
 * [SQL](#sql)
 
@@ -29,11 +30,18 @@
 ### Go
 
 * [Выполните первые шаги с помощью Go](https://docs.microsoft.com/ru-ru/learn/paths/go-first-steps/) - Microsoft
+* [RunQuest - интерактивный тренажёр по Go](https://runquest.ru/tracks/go) - RunQuest (бесплатные базовые модули, требуется регистрация)
 
 
 ### Python
 
 * [Pythontutor](https://pythontutor.ru)
+* [RunQuest - интерактивный тренажёр по Python](https://runquest.ru/tracks/python) - RunQuest (бесплатные базовые модули, требуется регистрация)
+
+
+### Rust
+
+* [RunQuest - интерактивный тренажёр по Rust](https://runquest.ru/tracks/rust) - RunQuest (бесплатные базовые модули, требуется регистрация)
 
 
 ### Solidity
@@ -43,6 +51,7 @@
 
 ### SQL
 
+* [RunQuest - интерактивный тренажёр по SQL](https://runquest.ru/tracks/sql) - RunQuest (бесплатные базовые модули, требуется регистрация)
 * [Тренажёр SQL](https://koddo.ru/trainers/sql) - Koddo (19 задач с автопроверкой в браузере, без регистрации)
 * [SQL-детектив](https://koddo.ru/games/sql-detective) - Koddo (браузерная игра-расследование: 7 запросов к 8 таблицам PostgreSQL, без регистрации)
 * [SQL упражнения](https://www.sql-ex.ru/?Lang=0)

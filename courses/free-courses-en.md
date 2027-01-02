@@ -372,7 +372,6 @@
 * [CryptoZombies.io](https://cryptozombies.io) - CleverFlare, Loom Network
 * [Decentralized AI at Scale with NVIDIA Flare](https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-29+V1) - NVIDIA Deep Learning Institute
 * [Ethereum Developer Bootcamp](https://www.alchemy.com/university/courses/ethereum) - Alchemy University
-* [Flow Course](https://web.archive.org/web/20260518180753/https://learnweb3.io/courses/flow-course/) - LearnWeb3 *( :card_file_box: archived)*
 * [Free Blockchain Development Courses](https://www.youtube.com/playlist?list=PLS5SEs8ZftgUNcUVXtn2KXiE1Ui9B5UrY) - Dapp University
 * [Learn Blockchain](https://www.youtube.com/playlist?list=PLlp912GlUiC1xPnwVmKgIiuMERetMwre9) - Roomyan
 * [Smart Contract Security](https://updraft.cyfrin.io/courses/security) - Cyfrin Updraft

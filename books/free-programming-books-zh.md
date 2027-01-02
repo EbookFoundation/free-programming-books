@@ -109,7 +109,7 @@
 ### 编程艺术
 
 * [编程入门指南](http://www.kancloud.cn/kancloud/intro-to-prog/52592)
-* [程序员编程艺术](https://github.com/julycoding/The-Art-Of-Programming-by-July)
+* [程序员编程艺术](https://github.com/julycoding/The-Art-Of-Programming-By-July-2nd)
 * [每个程序员都应该了解的内存知识 (第一部分)](http://www.oschina.net/translate/what-every-programmer-should-know-about-memory-part1)
 
 
@@ -233,7 +233,7 @@
 * [GNU make 指南](http://docs.huihoo.com/gnu/linux/gmake.html)
 * [Gradle 2 用户指南](https://github.com/waylau/Gradle-2-User-Guide)
 * [Gradle 中文使用文档](http://yuedu.baidu.com/ebook/f23af265998fcc22bcd10da2)
-* [Joel谈软件](https://web.archive.org/web/20170616013024/http://local.joelonsoftware.com/wiki/Chinese_(Simplified))
+* [Joel谈软件](https://web.archive.org/web/20170616013024/http://local.joelonsoftware.com/wiki/Chinese_%28Simplified%29)
 * [selenium 中文文档](https://einverne.gitbook.io/selenium-doc/)
 
 
@@ -290,7 +290,7 @@
 * [Chrome扩展开发文档](http://open.chrome.360.cn/extension_dev/overview.html)
 * [Growth: 全栈增长工程师指南](https://github.com/phodal/growth-ebook)
 * [Grunt中文文档](http://www.gruntjs.net)
-* [Gulp 入门指南](https://github.com/nimojs/gulp-book)
+* [Gulp 入门指南](https://github.com/nimoc/gulp-book)
 * [gulp中文文档](http://www.gulpjs.com.cn/docs/)
 * [HTTP 接口设计指北](https://github.com/bolasblack/http-api-guide)
 * [JSON风格指南](https://github.com/darcyliu/google-styleguide/blob/master/JSONStyleGuide.md)
@@ -309,7 +309,7 @@
 ### Android
 
 * [Android Note(开发过程中积累的知识点)](https://github.com/CharonChui/AndroidNote)
-* [Android开发技术前线(android-tech-frontier)](https://github.com/bboyfeiyu/android-tech-frontier)
+* [Android开发技术前线(android-tech-frontier)](https://github.com/hehonghui/android-tech-frontier)
 * [Google Material Design 正體中文版](https://wcc723.gitbooks.io/google_design_translate/content/style-icons.html) - Tillonter, 陳世能, Sean Chen, et al.
 * [Google Material Design 中文协同翻译](https://github.com/1sters/material_design_zh) - 1sters 极客实验室, 四勾 4J, IceskYsl, et al.
 * [Point-of-Android](https://github.com/FX-Max/Point-of-Android)

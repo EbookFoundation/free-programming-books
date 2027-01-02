@@ -108,6 +108,7 @@ Books that cover a specific programming language can be found in the [BY PROGRAM
 * [Algorithms for Decision Making](https://algorithmsbook.com/decisionmaking/) - Mykel J. Kochenderfer, Tim A. Wheeler, Kyle H. Wray (HTML, PDF) (CC BY-NC-ND)
 * [Algorithms for Modern Hardware](https://en.algorithmica.org/hpc/) - Sergey Slotin (HTML) *( :construction: in process)*
 * [Algorithms Notes for Professionals](https://goalkicker.com/AlgorithmsBook) - Compiled from StackOverflow Documentation (PDF)
+* [Algorithms: Sorting, Searching, and Problem Solving](https://alanchan.is-a.dev/bitstudy/en/books/algorithms/) - Alan Chan (HTML)
 * [An Open Guide to Data Structures and Algorithms](https://open.umn.edu/opentextbooks/textbooks/an-open-guide-to-data-structures-and-algorithms) - Paul W. Bible, Lucas Moser (PDF)
 * [Annotated Algorithms in Python: Applications in Physics, Biology, and Finance](https://github.com/mdipierro/nlib) - Massimo Di Pierro
 * [Binary Trees](https://web.archive.org/web/20260429190107/http://cslibrary.stanford.edu/110/BinaryTrees.pdf) - Nick Parlante (PDF) *( :card_file_box: archived)*

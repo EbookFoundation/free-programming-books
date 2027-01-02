@@ -57,8 +57,8 @@
 
 ### JavaScript
 
-* [تعلم JavaScript&rlm;](https://itwadi.com/node/3002) - Cody Lindley,&rlm; عبداللطيف ايمش&rlm; (PDF)
 * [الدورة التعليمية الحديثة لـ JavaScript&rlm;](https://ar.javascript.info) - Ilya Kantor&rlm; (HTML) *( :construction: in process)*
+* [تعلم JavaScript&rlm;](https://itwadi.com/node/3002) - Cody Lindley,&rlm; عبداللطيف ايمش&rlm; (PDF)
 * [سلسلة تعلم Next.js&rlm; بالعربية](https://blog.abdelhadi.org/learn-nextjs-in-arabic/) - Flavio Copes,&rlm; عبدالهادي الأندلسي
 
 

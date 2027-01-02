@@ -66,6 +66,8 @@ def load_config(path):
             with open(path, encoding='utf-8') as f:
                 data = yaml.safe_load(f) or {}
                 conf = data.get('rtl_config', {})
+                if 'severity' in conf:
+                    conf['severity'] = {**default['severity'], **conf['severity']}
                 default.update(conf)
         except Exception as e:
             print(f"::warning file={path}::Could not load config: {e}. Using defaults.") # Output to stdout for GitHub Actions

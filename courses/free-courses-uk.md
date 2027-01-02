@@ -1,6 +1,7 @@
 ### Index
 
 * [C++](#cpp)
+* [Git](#git)
 * [Go](#go)
 * [Java](#java)
 * [PHP](#php)
@@ -18,6 +19,11 @@ ADV - Просунутий. Тонкощі.
 ### <a id="cpp"></a>C++
 
 * [Мова програмування C++](https://stepik.org/course/67114) - Александр Руденко (Stepik) (BEG)
+
+
+### Git
+
+* [Git і GitHub — як опублікувати перший сайт](https://devguide.com.ua/materials/git-i-github-vid-osnov-do-publikatsii-saitu) - Вадим Гук (DevGuide) (BEG)
 
 
 ### Go

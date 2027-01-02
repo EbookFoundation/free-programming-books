@@ -51,7 +51,7 @@
 
 ### SQL
 
-* [RunQuest - интерактивный тренажёр по SQL](https://runquest.ru/tracks/sql) - RunQuest (бесплатные базовые модули, требуется регистрация)
 * [Тренажёр SQL](https://koddo.ru/trainers/sql) - Koddo (19 задач с автопроверкой в браузере, без регистрации)
+* [RunQuest - интерактивный тренажёр по SQL](https://runquest.ru/tracks/sql) - RunQuest (бесплатные базовые модули, требуется регистрация)
 * [SQL-детектив](https://koddo.ru/games/sql-detective) - Koddo (браузерная игра-расследование: 7 запросов к 8 таблицам PostgreSQL, без регистрации)
 * [SQL упражнения](https://www.sql-ex.ru/?Lang=0)
